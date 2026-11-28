@@ -52,7 +52,7 @@
 - ./scripts/check.sh step 2/6: JavaScript budget (scripts/check-js.mjs, gzip of the scripts six key pages load from out/, budget 10 % over the 2026-11-28 baseline of 194-203 kB). Branch work/js-budget, not merged.
 - Six more theme pages (branch work/js-budget, not merged): /kalas/tema/prinsesskalas, djungelkalas, ninjakalas, detektivkalas, spokkalas, discokalas; single-product themes get a title without "1 kalaspaket". check.sh passes (88 pages, SEO 0 findings), no overflow at 320/375 px.
 - Four more theme pages: vilda-vastern-kalas, filmkvallskalas, konstnarskalas, pysselkalas. Every product theme now has a page (20). Branch renamed work/theme-pages, PR #29 (stacked on #27).
-- Blog guides tema-prinsesskalas, tema-discokalas, tema-djungelkalas and tema-ninjakalas (on PR #29's branch), linked from their theme and product pages; six more to go.
+- Blog guides tema-prinsesskalas, tema-discokalas, tema-djungelkalas, tema-ninjakalas, tema-detektivkalas and tema-spokkalas (on PR #29's branch), linked from their theme and product pages; four more to go; the order email links them too once the Worker is redeployed (lib/email.ts uses the theme guides).
 - Release routine: before merge `./scripts/check.sh`; after the deploy (site and, if lib/ changed, Worker) `node scripts/smoke-live.mjs` (read-only, exits 1 on any failure).
 - Blog photos are WebP with 600 px variants too (/kalasbloggen images 1.7 MB to 1.2 MB on a phone). Part of PR #23.
 - 2026-10-31: PR #8 merged by Joel, KALAS20 no longer shown live (checked). PR #23 had a conflict with it in /om-kalaseriet; main merged into the release branch, conflict resolved (fallback font + KALAS20 switch), ./scripts/check.sh passes, #23 mergeable again.
@@ -910,3 +910,4 @@
 - 2026-11-28 17:35: Fyra sista temasidorna klara (vilda västern, filmkväll, konstnär, pyssel): nu har alla 20 teman en egen landningssida. Allt ligger i PR #29 (staplad på #27) tillsammans med JS-budgetkollen; check.sh passerar, inget spiller över i mobilbredd. Ej mergad eller deployad.
 - 2026-11-28 18:19: Inget nytt att bygga: allt i backloggen väntar på Joel (PR #29 överst). Kontrollerade de gamla öppna PR:erna #10 och #12–#22: alla finns redan i main via #23 och kan stängas. Jag fick inte stänga dem själv, så det ligger som punkt 2 i backloggen.
 - 2026-11-28 19:05: Två nya temaguider i bloggen: Prinsesskalas och Discokalas, länkade från sina temasidor och produktsidor. De ligger i PR #29 (ej mergad). check.sh passerar. Nästa pass: guider för resten av de nya temana, två i taget.
+- 2026-11-28 19:50: Två temaguider till i bloggen: Djungelkalas och Ninjakalas, länkade från temasidor och produktsidor (PR #29, ej mergad). check.sh passerar. Sex guider kvar, två per pass.

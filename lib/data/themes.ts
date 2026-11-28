@@ -185,6 +185,7 @@ export const themePages: ThemePage[] = [
   },
   {
     slug: 'detektivkalas',
+    guide: 'tema-detektivkalas',
     themes: ['detektiv'],
     heading: 'Detektivkalas',
     description: 'Detektivkalas för 6-åringar: kalaspaket med lekar, recept, inbjudan och diplom. Ladda ner direkt för 129 kr och skriv ut hemma.',
@@ -197,6 +198,7 @@ export const themePages: ThemePage[] = [
   },
   {
     slug: 'spokkalas',
+    guide: 'tema-spokkalas',
     themes: ['spök'],
     heading: 'Spökkalas',
     description: 'Spökkalas för 6-åringar: kalaspaket med lekar, recept, inbjudan och diplom. Ladda ner direkt för 129 kr och skriv ut hemma.',

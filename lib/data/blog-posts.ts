@@ -29,6 +29,50 @@ export function isoDate(date: string): string {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'tema-detektivkalas',
+    title: 'Detektivkalas: Guide till mysteriet, lekar och meny',
+    summary: 'Så gör du ett detektivkalas för 6-åringar, med ett mysterium att lösa, ledtrådslekar och mat för små spanare.',
+    body: `<h2>På ett detektivkalas löser gästerna ett mysterium tillsammans. Temat passar nyfikna sexåringar som gillar gåtor, ledtrådar och att leta. Här är vår guide till ett fall som hela kalaset hjälps åt att lösa.</h2>
+<h3>Stämningen</h3><p>Ett detektivkontor hemma: en skrivbordslampa, avspärrningsband av papper vid "brottsplatsen", fotspår av papper på golvet och en anslagstavla där ledtrådarna sätts upp under kalaset.</p>
+<h3>Inbjudningar</h3><p>Skriv inbjudan som ett hemligt uppdrag: "Detektiver sökes, ett mysterium måste lösas". Skriv tid och plats i en enkel kod som barnet och föräldrarna får knäcka tillsammans.</p>
+<h3>Utklädnad</h3><p>En hatt, ett förstoringsglas och ett detektivkort med namn och foto, som gästerna kan fylla i när de kommer.</p>
+<h3>Lekar i prioritetsordning</h3>
+<ul>
+<li><strong>Det försvunna föremålet</strong>: något har försvunnit från kalasbordet, kanske tårtljusen. Ledtrådar gömda i rummet leder fram till var det finns.</li>
+<li><strong>Fingeravtrycken</strong>: barnen gör sina fingeravtryck med stämpeldyna och jämför dem med förstoringsglaset.</li>
+<li><strong>Vad har ändrats?</strong>: barnen tittar på ett bord med saker, går ut, och när de kommer in har en sak flyttats eller försvunnit.</li>
+<li><strong>Fallet är löst</strong>: detektiverna samlas, berättar hur de löste fallet och får sitt diplom, sedan tårta.</li>
+</ul>
+<h3>Maten</h3><p>Smörgåsar utskurna som förstoringsglas, "bevispåsar" med popcorn eller frukt, saft och en tårta med fotspår av glasyr.</p>
+<h3>Kalaspåsen</h3><p>Ett litet förstoringsglas, detektivkortet barnet gjorde och ett diplom som "Mästerdetektiv".</p>
+<p><a href="/kalas/tema/detektivkalas">Detektivkalaset finns för 6-åringar</a> med 20 färdiga lekar och aktiviteter, 20 recept, inbjudan, diplom, spellistor, dekorationstips och körschema.</p>`,
+    category: 'Tema-guide',
+    date: '28 november 2026',
+    imageUrl: '/wf/images/covers/detektivkalaset-for-6-aringar.jpg',
+  },
+  {
+    slug: 'tema-spokkalas',
+    title: 'Spökkalas: Guide till mysigt rysliga lekar och meny',
+    summary: 'Så gör du ett spökkalas för 6-åringar, med lagom mycket spänning, spöklekar och mat i svart och orange.',
+    body: `<h2>Ett spökkalas bjuder på lagom mycket spänning för sexåringar som gillar att rysa lite. Det passar extra bra kring Halloween men fungerar hela året. Här är vår guide till ett kalas som är mer mysigt än läskigt.</h2>
+<h3>Stämningen</h3><p>Dämpat ljus, ficklampor och ljusslingor. Spöken av vita sopsäckar eller lakan, spindelnät av bomull i hörnen och orange och svarta ballonger. Ha alltid taklampan nära till hands för den som tycker att det blir för mörkt.</p>
+<h3>Inbjudningar</h3><p>Skriv inbjudan som en hälsning från ett snällt spöke som bjuder in till sitt slott. Skriv gärna att gästerna får komma utklädda.</p>
+<h3>Utklädnad</h3><p>Ett lakan med hål, en häxhatt, en mantel eller lite ansiktsmålning. Det viktiga är att det är roligt, inte att det är otäckt.</p>
+<h3>Lekar i prioritetsordning</h3>
+<ul>
+<li><strong>Spökjakten</strong>: små pappersspöken är gömda i rummet och barnen letar med ficklampor.</li>
+<li><strong>Mumien</strong>: barnen lindar in varandra i toapapper i par. Snabbast och snyggast mumie vinner en applåd.</li>
+<li><strong>Spöket kommer</strong>: som "Under hökens vingar": spöket försöker fånga de andra när de springer över golvet.</li>
+<li><strong>Spökhistorien</strong>: alla samlas med ficklampor och en vuxen berättar en kort, snäll spökhistoria innan tårtan.</li>
+</ul>
+<h3>Maten</h3><p>Bananspöken med ögon av russin, mandariner som pumpor, korv inlindad som mumier i smördeg och en svart eller orange tårta med spöken av maräng.</p>
+<h3>Kalaspåsen</h3><p>En liten ficklampa eller ett självlysande armband, några spökklistermärken och ett diplom som "Modig spökjägare".</p>
+<p><a href="/kalas/tema/spokkalas">Spökkalaset finns för 6-åringar</a> med 20 färdiga lekar och aktiviteter, 20 recept, inbjudan, diplom, spellistor, dekorationstips och körschema.</p>`,
+    category: 'Tema-guide',
+    date: '28 november 2026',
+    imageUrl: '/wf/images/covers/spokkalaset-for-6-aringar.jpg',
+  },
+  {
     slug: 'tema-djungelkalas',
     title: 'Djungelkalas: Guide till regnskog, djurlekar och meny',
     summary: 'Så gör du ett djungelkalas för 4-åringar, med en regnskog hemma, djurlekar och mat för små upptäcktsresande.',
@@ -532,6 +576,8 @@ const POST_OFFERS: Record<string, PostOffer> = {
   'tema-discokalas': { label: 'Alla discokalas', href: '/kalas/tema/discokalas' },
   'tema-djungelkalas': { label: 'Alla djungelkalas', href: '/kalas/tema/djungelkalas' },
   'tema-ninjakalas': { label: 'Alla ninjakalas', href: '/kalas/tema/ninjakalas' },
+  'tema-detektivkalas': { label: 'Alla detektivkalas', href: '/kalas/tema/detektivkalas' },
+  'tema-spokkalas': { label: 'Alla spökkalas', href: '/kalas/tema/spokkalas' },
   'tema-safarikalas': { label: 'Alla safarikalas', href: '/kalas/tema/safarikalas' },
   'sa-skapar-du-en-magisk-skattjakt-till-barnkalaset': { label: 'Piratkalas med skattjakt-känsla', href: '/kalas/tema/piratkalas' },
   'lekar-for-6-aringar': { label: 'Kalas för 6-åringar', href: '/kalas/6-aringar' },
