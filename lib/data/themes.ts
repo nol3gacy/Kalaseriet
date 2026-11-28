@@ -224,6 +224,7 @@ export const themePages: ThemePage[] = [
   },
   {
     slug: 'vilda-vastern-kalas',
+    guide: 'tema-vilda-vastern-kalas',
     themes: ['vilda västern'],
     heading: 'Vilda västern-kalas',
     description: 'Vilda västern-kalas för 5-åringar: kalaspaket med lekar, recept, inbjudan och diplom. Ladda ner direkt för 129 kr och skriv ut hemma.',
@@ -236,6 +237,7 @@ export const themePages: ThemePage[] = [
   },
   {
     slug: 'filmkvallskalas',
+    guide: 'tema-filmkvallskalas',
     themes: ['filmkväll'],
     heading: 'Filmkvällskalas',
     description: 'Filmkvällskalas för 7- och 8-åringar: kalaspaket med lekar, recept, inbjudan och diplom. Ladda ner direkt för 129 kr och skriv ut hemma.',
@@ -248,6 +250,7 @@ export const themePages: ThemePage[] = [
   },
   {
     slug: 'konstnarskalas',
+    guide: 'tema-konstnarskalas',
     themes: ['konstnär'],
     heading: 'Konstnärskalas',
     description: 'Konstnärskalas för 7- och 8-åringar: kalaspaket med lekar, recept, inbjudan och diplom. Ladda ner direkt för 129 kr och skriv ut hemma.',
@@ -260,6 +263,7 @@ export const themePages: ThemePage[] = [
   },
   {
     slug: 'pysselkalas',
+    guide: 'tema-pysselkalas',
     themes: ['pyssla', 'pyssel'],
     heading: 'Pysselkalas',
     description: 'Pysselkalas för 7- och 8-åringar: kalaspaket med lekar, recept, inbjudan och diplom. Ladda ner direkt för 129 kr och skriv ut hemma.',
