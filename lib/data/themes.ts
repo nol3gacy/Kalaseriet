@@ -216,6 +216,54 @@ export const themePages: ThemePage[] = [
       'Discokalaset finns för 7- och 8-åringar. Paketet innehåller 20 färdiga lekar och aktiviteter, 20 recept, inbjudan att skriva ut och fylla i, diplom, länk till spellistor, tips på dekorationer samt checklista och körschema.',
     ],
   },
+  {
+    slug: 'vilda-vastern-kalas',
+    themes: ['vilda västern'],
+    heading: 'Vilda västern-kalas',
+    description: 'Vilda västern-kalas för 5-åringar: kalaspaket med lekar, recept, inbjudan och diplom. Ladda ner direkt för 129 kr och skriv ut hemma.',
+    seoHeading: 'Så ordnar du ett vilda västern-kalas',
+    paragraphs: [
+      'Ett vilda västern-kalas gör gästerna till cowboys och cowgirls för en dag. Femåringar älskar att rida på käpphästar, leta guld och hålla ordning i stan som sheriff. Hattar, scarfar och en sheriffstjärna av papper är allt som behövs för att klä ut sig.',
+      'Låt kalaset vara en dag på ranchen. Gästerna anländer till saloonen, klarar några prov som riktiga cowboys och samlas till sist kring lägerelden för tårta. Korta aktiviteter med tydliga regler passar femåringar bäst.',
+      'Vilda västern-kalaset finns för 5-åringar. Paketet innehåller 20 färdiga lekar och aktiviteter, 20 recept, inbjudan att skriva ut och fylla i, diplom, länk till spellistor, tips på dekorationer samt checklista och körschema.',
+    ],
+  },
+  {
+    slug: 'filmkvallskalas',
+    themes: ['filmkväll'],
+    heading: 'Filmkvällskalas',
+    description: 'Filmkvällskalas för 7- och 8-åringar: kalaspaket med lekar, recept, inbjudan och diplom. Ladda ner direkt för 129 kr och skriv ut hemma.',
+    seoHeading: 'Så ordnar du ett filmkvällskalas',
+    paragraphs: [
+      'Ett filmkvällskalas är ett lugnare kalas för sju- och åttaåringar som gillar att mysa. Temat passar bra när det är mörkt ute, i en mindre lägenhet eller för ett sovkalas. Filtar, kuddar på golvet och en egen biljettkassa gör vardagsrummet till en biograf.',
+      'Varva filmen med lekar före och efter så att det blir ett kalas och inte bara en film. Välj film i förväg tillsammans med barnet och kolla åldersgränsen, så slipper du diskussioner när gästerna har kommit. Popcorn i strutar hör till.',
+      'Filmkvällskalaset finns för 7- och 8-åringar. Paketet innehåller 20 färdiga lekar och aktiviteter, 20 recept, inbjudan att skriva ut och fylla i, diplom, länk till spellistor, tips på dekorationer samt checklista och körschema.',
+    ],
+  },
+  {
+    slug: 'konstnarskalas',
+    themes: ['konstnär'],
+    heading: 'Konstnärskalas',
+    description: 'Konstnärskalas för 7- och 8-åringar: kalaspaket med lekar, recept, inbjudan och diplom. Ladda ner direkt för 129 kr och skriv ut hemma.',
+    seoHeading: 'Så ordnar du ett konstnärskalas',
+    paragraphs: [
+      'På ett konstnärskalas får gästerna skapa egna konstverk att ta med hem. Temat passar kreativa sju- och åttaåringar och fungerar lika bra för barn som inte gillar att tävla. Gamla skjortor som målarrockar och en plastduk på bordet är bra att ha.',
+      'Gör kalaset till en ateljé eller ett galleri. Låt barnen prova några olika tekniker och avsluta med en vernissage där varje konstverk visas upp. Torkplats för målningarna och påsar att bära hem dem i sparar mycket stress i slutet.',
+      'Konstnärskalaset finns för 7- och 8-åringar. Paketet innehåller 20 färdiga lekar och aktiviteter, 20 recept, inbjudan att skriva ut och fylla i, diplom, länk till spellistor, tips på dekorationer samt checklista och körschema.',
+    ],
+  },
+  {
+    slug: 'pysselkalas',
+    themes: ['pyssla', 'pyssel'],
+    heading: 'Pysselkalas',
+    description: 'Pysselkalas för 7- och 8-åringar: kalaspaket med lekar, recept, inbjudan och diplom. Ladda ner direkt för 129 kr och skriv ut hemma.',
+    seoHeading: 'Så ordnar du ett pysselkalas',
+    paragraphs: [
+      'Ett pysselkalas är för barn som tycker om att göra saker med händerna. Sju- och åttaåringar klarar mer avancerade pyssel och blir stolta över det de gjort. Material från hemmet räcker långt: papper, lim, garn, tejp och sådant som annars hade slängts.',
+      'Ställ i ordning pysselstationerna innan gästerna kommer och låt barnen gå runt i sin egen takt. Planera några korta lekar mellan pysslen så att alla får röra sig. Det barnen gjort fungerar fint som kalaspåse att ta med hem.',
+      'Pysselkalaset finns för 7- och 8-åringar. Paketet innehåller 20 färdiga lekar och aktiviteter, 20 recept, inbjudan att skriva ut och fylla i, diplom, länk till spellistor, tips på dekorationer samt checklista och körschema.',
+    ],
+  },
 ]
 
 export function themePageFor(productTheme: string) {
