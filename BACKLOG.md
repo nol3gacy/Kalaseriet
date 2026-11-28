@@ -3,7 +3,7 @@
 Top item next. Keep 5–15 items, ordered by what brings paying customers closer.
 Live site with real customers: work on a branch, never deploy, propose to Joel.
 
-1. Joel: PR (theme pages + JS budget, see STATUS) — 20 theme landing pages instead of 10, each single-product theme now has one. Review and merge when you want them live.
+1. Joel: PR #29 (theme pages + JS budget, stacked on #27) — 20 theme landing pages instead of 10, each single-product theme now has one. Review and merge when you want them live.
 2. Joel, after go-live 2026-11-21: one real test purchase to confirm the new order email (PDF link, guides) and the PDF download, the only part not testable without paying. Live click-through checked 15:05 (390 px Safari engine and desktop Chrome): Köp nu -> Stripe 129 kr, cart badge 1, /varukorg 1 row 129 kr, checkout -> Stripe, no JS errors. The Vercel "Security Checkpoint" that blocked automated clients from the mini around 14:40 had lifted by 15:00. Since 2026-11-23 Stripe is the new account (No Legacy AB): the test purchase also confirms the new webhook secret.
 2. (Blocked: needs real review data from Joel) Real per-product reviews, no fabricated ratings.
 3. Newsletter: footer sign-ups now reach the shop inbox (live 2026-10-29, subject "Kontakt från Nyhetsbrev"). A real list and sending need an email service; Joel's OK.
