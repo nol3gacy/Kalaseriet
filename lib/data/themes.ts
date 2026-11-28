@@ -159,6 +159,7 @@ export const themePages: ThemePage[] = [
   },
   {
     slug: 'djungelkalas',
+    guide: 'tema-djungelkalas',
     themes: ['djungel'],
     heading: 'Djungelkalas',
     description: 'Djungelkalas för 4-åringar: kalaspaket med lekar, recept, inbjudan och diplom. Ladda ner direkt för 129 kr och skriv ut hemma.',
@@ -171,6 +172,7 @@ export const themePages: ThemePage[] = [
   },
   {
     slug: 'ninjakalas',
+    guide: 'tema-ninjakalas',
     themes: ['ninja'],
     heading: 'Ninjakalas',
     description: 'Ninjakalas för 6-åringar: kalaspaket med lekar, recept, inbjudan och diplom. Ladda ner direkt för 129 kr och skriv ut hemma.',

@@ -29,6 +29,50 @@ export function isoDate(date: string): string {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'tema-djungelkalas',
+    title: 'Djungelkalas: Guide till regnskog, djurlekar och meny',
+    summary: 'Så gör du ett djungelkalas för 4-åringar, med en regnskog hemma, djurlekar och mat för små upptäcktsresande.',
+    body: `<h2>På ett djungelkalas blir vardagsrummet en regnskog full av djur. Temat passar fyraåringar som gillar att röra sig, härma djurläten och leta efter saker. Här är vår guide till en expedition genom djungeln.</h2>
+<h3>Stämningen</h3><p>Grönt överallt: gröna band eller crêpepapper från taket som lianer, gröna ballonger och gosedjur som apor, ormar och tigrar gömda i rummet. En filt över ett bord blir en grotta att krypa in i.</p>
+<h3>Inbjudningar</h3><p>Skriv inbjudan som en kallelse till en djungelexpedition och be gästerna tala om vilket djur de tycker mest om. Det djuret kan sedan dyka upp i lekarna.</p>
+<h3>Utklädnad</h3><p>Djuröron av papper på ett diadem, ansiktsmålning med morrhår eller tigerränder och en kikare av två toarullar räcker gott.</p>
+<h3>Lekar i prioritetsordning</h3>
+<ul>
+<li><strong>Djurjakten</strong>: gosedjur är gömda i rummet och barnen letar tillsammans. Varje djur som hittas får ett läte som alla härmar.</li>
+<li><strong>Lianbanan</strong>: barnen kryper under band som hänger från stolar och bord och svingar sig fram som apor, utan att riva ner några lianer.</li>
+<li><strong>Härma djuret</strong>: en vuxen visar ett djurkort och alla rör sig som det djuret tills musiken stannar.</li>
+<li><strong>Vattenhålet</strong>: en lugn stund där alla djur samlas, en kort saga om djungeln och sedan tårta.</li>
+</ul>
+<h3>Maten</h3><p>Fruktspett i djungelns färger, bananer, små smörgåsar utskurna som djur, vatten i egna flaskor och en grön tårta med djur av marsipan eller plast.</p>
+<h3>Kalaspåsen</h3><p>Ett litet gosedjur eller djurfigur, djurklistermärken och ett diplom som "Modig djungelforskare".</p>
+<p><a href="/kalas/tema/djungelkalas">Djungelkalaset finns för 4-åringar</a> med 20 färdiga lekar och aktiviteter, 20 recept, inbjudan, diplom, spellistor, dekorationstips och körschema.</p>`,
+    category: 'Tema-guide',
+    date: '28 november 2026',
+    imageUrl: '/wf/images/covers/djungelkalaset-for-4-aringar.jpg',
+  },
+  {
+    slug: 'tema-ninjakalas',
+    title: 'Ninjakalas: Guide till ninjaskola, lekar och meny',
+    summary: 'Så gör du ett ninjakalas för 6-åringar, med ninjaskola, smyglekar och mat för smidiga krigare.',
+    body: `<h2>Ett ninjakalas är för barn som vill vara snabba, smidiga och tysta som skuggor. Temat ger gott om rörelse och passar en livlig grupp sexåringar. Här är vår guide till en dag i ninjaskolan.</h2>
+<h3>Stämningen</h3><p>Svart, rött och en färg per gäst. Häng upp papperslyktor, lägg ut mattor eller madrasser som träningsyta och sätt upp en tavla där varje ninjas klarade prov bockas av.</p>
+<h3>Inbjudningar</h3><p>Skriv inbjudan som ett hemligt meddelande till ninjaskolans nya elever, gärna med en ledtråd som måste läsas i en spegel.</p>
+<h3>Utklädnad</h3><p>Ett pannband i barnets egen färg räcker för att bli ninja. Låt gästerna få sitt pannband vid dörren, så är alla utklädda från start.</p>
+<h3>Lekar i prioritetsordning</h3>
+<ul>
+<li><strong>Smygprovet</strong>: barnen ska smyga fram till en vuxen som står med ryggen till. Hör hon något vänder hon sig om och alla fryser.</li>
+<li><strong>Laserbanan</strong>: snören eller band spänns kors och tvärs i en korridor, och ninjorna tar sig igenom utan att nudda.</li>
+<li><strong>Balansprovet</strong>: gå längs ett rep på golvet med en ärtpåse på huvudet.</li>
+<li><strong>Ninjaexamen</strong>: varje barn visar sitt bästa ninjasteg och får sitt diplom, sedan tårta.</li>
+</ul>
+<h3>Maten</h3><p>Små risbollar eller sushi-liknande rullar av smörgåsbröd, gurkstavar med dipp, ätpinnar att öva med och en tårta med ett ninjapannband av marsipan.</p>
+<h3>Kalaspåsen</h3><p>Pannbandet barnet bar på kalaset, några klistermärken och ett diplom som "Utexaminerad ninja".</p>
+<p><a href="/kalas/tema/ninjakalas">Ninjakalaset finns för 6-åringar</a> med 20 färdiga lekar och aktiviteter, 20 recept, inbjudan, diplom, spellistor, dekorationstips och körschema.</p>`,
+    category: 'Tema-guide',
+    date: '28 november 2026',
+    imageUrl: '/wf/images/covers/ninjakalaset-for-6-aringar.jpg',
+  },
+  {
     slug: 'tema-prinsesskalas',
     title: 'Prinsesskalas: Guide till slott, lekar och kunglig meny',
     summary: 'Så gör du ett prins- och prinsesskalas för 4-åringar, med kronor, slottslekar och en festmåltid för hela hovet.',
@@ -486,6 +530,8 @@ const POST_OFFERS: Record<string, PostOffer> = {
   'tema-aventyrskalas': { label: 'Alla äventyrskalas', href: '/kalas/tema/aventyrskalas' },
   'tema-prinsesskalas': { label: 'Alla prinsesskalas', href: '/kalas/tema/prinsesskalas' },
   'tema-discokalas': { label: 'Alla discokalas', href: '/kalas/tema/discokalas' },
+  'tema-djungelkalas': { label: 'Alla djungelkalas', href: '/kalas/tema/djungelkalas' },
+  'tema-ninjakalas': { label: 'Alla ninjakalas', href: '/kalas/tema/ninjakalas' },
   'tema-safarikalas': { label: 'Alla safarikalas', href: '/kalas/tema/safarikalas' },
   'sa-skapar-du-en-magisk-skattjakt-till-barnkalaset': { label: 'Piratkalas med skattjakt-känsla', href: '/kalas/tema/piratkalas' },
   'lekar-for-6-aringar': { label: 'Kalas för 6-åringar', href: '/kalas/6-aringar' },
