@@ -146,6 +146,7 @@ export const themePages: ThemePage[] = [
   },
   {
     slug: 'prinsesskalas',
+    guide: 'tema-prinsesskalas',
     themes: ['prins prinsessa', 'prins &'],
     heading: 'Prinsesskalas',
     description: 'Prinsesskalas för 4-åringar: kalaspaket med lekar, recept, inbjudan och diplom. Ladda ner direkt för 129 kr och skriv ut hemma.',
@@ -206,6 +207,7 @@ export const themePages: ThemePage[] = [
   },
   {
     slug: 'discokalas',
+    guide: 'tema-discokalas',
     themes: ['disco'],
     heading: 'Discokalas',
     description: 'Discokalas för 7- och 8-åringar: kalaspaket med lekar, recept, inbjudan och diplom. Ladda ner direkt för 129 kr och skriv ut hemma.',

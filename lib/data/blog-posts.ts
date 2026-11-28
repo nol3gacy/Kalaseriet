@@ -29,6 +29,50 @@ export function isoDate(date: string): string {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'tema-prinsesskalas',
+    title: 'Prinsesskalas: Guide till slott, lekar och kunglig meny',
+    summary: 'Så gör du ett prins- och prinsesskalas för 4-åringar, med kronor, slottslekar och en festmåltid för hela hovet.',
+    body: `<h2>Ett prins- och prinsesskalas är för barn som drömmer om slott, kronor och sagor. Här är vår guide till en dag på slottet, där både prinsar och prinsessor är välkomna.</h2>
+<h3>Stämningen</h3><p>Guld, rosa, lila eller kungsblått, välj två färger och håll dig till dem. En "tron" av en stol med en filt över, en röd matta av en handduk vid dörren och girlanger med små flaggor gör vardagsrummet till en slottssal.</p>
+<h3>Inbjudningar</h3><p>Skriv inbjudan som ett kungligt brev: "Du är inbjuden till slottet". Skriv gärna att alla får komma utklädda till prins, prinsessa, riddare eller drake, så känner sig ingen utanför.</p>
+<h3>Utklädnad</h3><p>Kronor av guldpapper kan gästerna göra själva när de kommer, det blir både välkomstaktivitet och utklädnad. En mantel av ett tygstycke räcker långt.</p>
+<h3>Lekar i prioritetsordning</h3>
+<ul>
+<li><strong>Kronverkstaden</strong>: barnen dekorerar sina egna kronor med klistermärken och glitter när de kommer, så har alla något att göra medan resten anländer.</li>
+<li><strong>Kungen/drottningen säger</strong>: som "Simon säger", fast med kungliga order som att niga, buga eller rida runt på en käpphäst.</li>
+<li><strong>Rädda draken</strong>: leta efter en gosedjursdrake som har gömt sig i slottet. Den som hittar den får gömma den nästa gång.</li>
+<li><strong>Balen</strong>: dansstopp till musik, där alla fryser som statyer när musiken tystnar.</li>
+</ul>
+<h3>Maten</h3><p>En "kunglig festmåltid" med små smörgåsar utskurna som kronor, fruktspett som trollstavar, saft i "bägare" och en tårta med en krona på toppen.</p>
+<h3>Kalaspåsen</h3><p>Kronan barnet gjorde själv, ett litet smycke eller en ring och ett diplom som "Hedersgäst på slottet".</p>
+<p><a href="/kalas/tema/prinsesskalas">Prins &amp; Prinsesskalaset finns för 4-åringar</a> med 20 färdiga lekar och aktiviteter, 20 recept, inbjudan, diplom, spellistor, dekorationstips och körschema.</p>`,
+    category: 'Tema-guide',
+    date: '28 november 2026',
+    imageUrl: '/wf/images/covers/prins-prinsesskalaset-for-4-aringar.jpg',
+  },
+  {
+    slug: 'tema-discokalas',
+    title: 'Discokalas: Guide till dansgolv, lekar och festmeny',
+    summary: 'Så gör du ett discokalas för 7- och 8-åringar, med dansgolv, danslekar och mat som orkar hela kvällen.',
+    body: `<h2>Ett discokalas är för barn som älskar musik och att dansa. Sju- och åttaåringar gillar att visa upp sina danssteg, och temat kräver nästan ingen förberedelse. Här är vår guide till ett dansgolv hemma.</h2>
+<h3>Stämningen</h3><p>Släck taklampan och använd färgade lampor, ljusslingor eller en discokula. Flytta undan möblerna så att det blir ett riktigt dansgolv, och ha en lugnare hörna med kuddar för den som behöver pausa.</p>
+<h3>Inbjudningar</h3><p>Skriv inbjudan som en biljett till kvällens disco och be varje gäst skriva sin favoritlåt på svarstalongen. Då har du spellistan klar och alla väntar på sin låt.</p>
+<h3>Utklädnad</h3><p>Glitter, paljetter, solglasögon och neonfärger. Den som vill kan klä ut sig till sin favoritartist.</p>
+<h3>Lekar i prioritetsordning</h3>
+<ul>
+<li><strong>Dansstopp</strong>: alla dansar tills musiken tystnar och fryser då som statyer. Den som rör sig hjälper till som domare nästa omgång.</li>
+<li><strong>Spegeldansen</strong>: barnen dansar två och två, den ena leder och den andra härmar, sedan byter de.</li>
+<li><strong>Gruppens koreografi</strong>: låt barnen hitta på en kort dans i små lag och visa den för de andra. Applåder till alla.</li>
+<li><strong>Röda mattan</strong>: varje gäst går ut på "scenen" och poserar medan de andra är fotografer.</li>
+</ul>
+<h3>Maten</h3><p>Mat som går att äta mellan danserna: minipizzor, grönsaksstavar med dipp, popcorn, mycket vatten och en tårta med strössel i alla färger.</p>
+<h3>Kalaspåsen</h3><p>Ett självlysande armband, ett par roliga solglasögon och ett diplom som "Kvällens dansare".</p>
+<p><a href="/kalas/tema/discokalas">Discokalaset finns för 7- och 8-åringar</a> med 20 färdiga lekar och aktiviteter, 20 recept, inbjudan, diplom, spellistor, dekorationstips och körschema.</p>`,
+    category: 'Tema-guide',
+    date: '28 november 2026',
+    imageUrl: '/wf/images/covers/discokalaset-for-7-8-aringar.jpg',
+  },
+  {
     slug: 'tema-aventyrskalas',
     title: 'Äventyrskalas: Guide till karta, lekar och meny',
     summary: 'Så gör du ett äventyrskalas för 4- och 5-åringar, med skattkarta, upptäcktsfärd och mat för små upptäckare.',
@@ -440,6 +484,8 @@ const POST_OFFERS: Record<string, PostOffer> = {
   'tema-sportkalas': { label: 'Alla sportkalas', href: '/kalas/tema/sportkalas' },
   'tema-vetenskapskalas': { label: 'Alla vetenskapskalas', href: '/kalas/tema/vetenskapskalas' },
   'tema-aventyrskalas': { label: 'Alla äventyrskalas', href: '/kalas/tema/aventyrskalas' },
+  'tema-prinsesskalas': { label: 'Alla prinsesskalas', href: '/kalas/tema/prinsesskalas' },
+  'tema-discokalas': { label: 'Alla discokalas', href: '/kalas/tema/discokalas' },
   'tema-safarikalas': { label: 'Alla safarikalas', href: '/kalas/tema/safarikalas' },
   'sa-skapar-du-en-magisk-skattjakt-till-barnkalaset': { label: 'Piratkalas med skattjakt-känsla', href: '/kalas/tema/piratkalas' },
   'lekar-for-6-aringar': { label: 'Kalas för 6-åringar', href: '/kalas/6-aringar' },
