@@ -50,6 +50,7 @@
 - PR #23 bundles the whole chain #9-#22 against main (same changes, one review and merge; checked: build, seo_check, email test, Worker typecheck, merges cleanly). #8 (hide KALAS20) is separate.
 - ./scripts/check.sh runs all release checks (build, SEO sweep, order-email test, Worker typecheck, now clean). Part of PR #23.
 - ./scripts/check.sh step 2/6: JavaScript budget (scripts/check-js.mjs, gzip of the scripts six key pages load from out/, budget 10 % over the 2026-11-28 baseline of 194-203 kB). Branch work/js-budget, not merged.
+- Six more theme pages (branch work/js-budget, not merged): /kalas/tema/prinsesskalas, djungelkalas, ninjakalas, detektivkalas, spokkalas, discokalas; single-product themes get a title without "1 kalaspaket". check.sh passes (88 pages, SEO 0 findings), no overflow at 320/375 px.
 - Release routine: before merge `./scripts/check.sh`; after the deploy (site and, if lib/ changed, Worker) `node scripts/smoke-live.mjs` (read-only, exits 1 on any failure).
 - Blog photos are WebP with 600 px variants too (/kalasbloggen images 1.7 MB to 1.2 MB on a phone). Part of PR #23.
 - 2026-10-31: PR #8 merged by Joel, KALAS20 no longer shown live (checked). PR #23 had a conflict with it in /om-kalaseriet; main merged into the release branch, conflict resolved (fallback font + KALAS20 switch), ./scripts/check.sh passes, #23 mergeable again.
@@ -901,3 +902,5 @@
 - 2026-11-26 19:01: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
 - 2026-11-26 19:46: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
 - 2026-11-26 20:31: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-28 15:20: Backloggens topp är Joels testköp, så passet gick till Överväg-raderna: JS-budgetkollen från Begraveriet är anpassad till vår statiska export och ligger som steg 2/6 i ./scripts/check.sh (baslinje 194–203 kB gzip på sex nyckelsidor, testat att den slår larm). Videotrim och Cloudflare-CMS passar inte och är strukna. Gren work/js-budget, ej mergad eller deployad.
+- 2026-11-28 16:04: Inget att bygga i det här passet: alla 14 punkter i BACKLOG.md väntar på Joel (testköpet överst, sedan beslut om mejladress, KALAS20, allergitexter, spellistor m.m.) och inga nya Överväg-rader har kommit. Senaste arbetet ligger på grenen work/js-budget (ej mergad).

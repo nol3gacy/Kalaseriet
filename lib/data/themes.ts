@@ -144,6 +144,78 @@ export const themePages: ThemePage[] = [
       'Äventyrskalaset finns för 4- och 5-åringar. I varje paket ingår 20 färdiga lekar och aktiviteter, 20 recept, inbjudan att skriva ut och fylla i, diplom, länk till spellistor, tips på dekorationer och en checklista med körschema.',
     ],
   },
+  {
+    slug: 'prinsesskalas',
+    themes: ['prins prinsessa', 'prins &'],
+    heading: 'Prinsesskalas',
+    description: 'Prinsesskalas för 4-åringar: kalaspaket med lekar, recept, inbjudan och diplom. Ladda ner direkt för 129 kr och skriv ut hemma.',
+    seoHeading: 'Så ordnar du ett prinsesskalas',
+    paragraphs: [
+      'Ett prins- och prinsesskalas är för barn som drömmer om slott, kronor och sagor. Temat är lätt att klä ut sig till: en krona av guldpapper, en mantel eller en finklänning ur utklädningslådan räcker. Skriv gärna i inbjudan att både prinsar och prinsessor är välkomna, så känner sig alla hemma.',
+      'Låt kalaset vara en dag på slottet. Gästerna anländer till ett kungligt välkomnande, klarar några uppdrag för riket och firar till sist med en festmåltid och tårta. En tydlig berättelse hjälper fyraåringar att hänga med och gör det lätt att gå från en aktivitet till nästa.',
+      'Prins & Prinsesskalaset finns för 4-åringar. Paketet innehåller 20 färdiga lekar och aktiviteter, 20 recept, inbjudan att skriva ut och fylla i, diplom, länk till spellistor, tips på dekorationer samt checklista och körschema.',
+    ],
+  },
+  {
+    slug: 'djungelkalas',
+    themes: ['djungel'],
+    heading: 'Djungelkalas',
+    description: 'Djungelkalas för 4-åringar: kalaspaket med lekar, recept, inbjudan och diplom. Ladda ner direkt för 129 kr och skriv ut hemma.',
+    seoHeading: 'Så ordnar du ett djungelkalas',
+    paragraphs: [
+      'På ett djungelkalas blir vardagsrummet en regnskog full av djur. Temat passar barn som gillar att röra sig, härma djurläten och leta efter saker, och det behövs inte mycket rekvisita: gröna band från taket, gosedjur gömda i rummet och några djuröron av papper skapar stämningen.',
+      'Bygg kalaset som en expedition genom djungeln. Gästerna blir upptäcktsresande som letar efter djur, tar sig förbi hinder och samlas till sist för att fira. Korta stationer med en tydlig början och ett slut passar fyraåringar bäst.',
+      'Djungelkalaset finns för 4-åringar. Paketet innehåller 20 färdiga lekar och aktiviteter, 20 recept, inbjudan att skriva ut och fylla i, diplom, länk till spellistor, tips på dekorationer samt checklista och körschema.',
+    ],
+  },
+  {
+    slug: 'ninjakalas',
+    themes: ['ninja'],
+    heading: 'Ninjakalas',
+    description: 'Ninjakalas för 6-åringar: kalaspaket med lekar, recept, inbjudan och diplom. Ladda ner direkt för 129 kr och skriv ut hemma.',
+    seoHeading: 'Så ordnar du ett ninjakalas',
+    paragraphs: [
+      'Ett ninjakalas är för barn som vill vara snabba, smidiga och tysta som skuggor. Temat ger gott om rörelse och passar bra för en livlig barngrupp. Ett pannband i svart eller i barnets favoritfärg är allt som behövs för att alla ska bli ninjor.',
+      'Låt kalaset vara en ninjaskola. Gästerna tränar balans, smyger och fokus, och varje klarat prov tar dem närmare målet att bli riktiga ninjor. Sexåringar gillar utmaningar med lite tävling, men se till att alla klarar sig vidare.',
+      'Ninjakalaset finns för 6-åringar. Paketet innehåller 20 färdiga lekar och aktiviteter, 20 recept, inbjudan att skriva ut och fylla i, diplom, länk till spellistor, tips på dekorationer samt checklista och körschema.',
+    ],
+  },
+  {
+    slug: 'detektivkalas',
+    themes: ['detektiv'],
+    heading: 'Detektivkalas',
+    description: 'Detektivkalas för 6-åringar: kalaspaket med lekar, recept, inbjudan och diplom. Ladda ner direkt för 129 kr och skriv ut hemma.',
+    seoHeading: 'Så ordnar du ett detektivkalas',
+    paragraphs: [
+      'På ett detektivkalas får gästerna lösa ett mysterium tillsammans. Temat passar nyfikna sexåringar som gillar ledtrådar, gåtor och att leta. Ett förstoringsglas, en anteckningsbok och en hatt gör vem som helst till detektiv.',
+      'Bygg kalaset kring ett fall som ska lösas. Varje aktivitet ger en ny ledtråd, och till sist pusslar detektiverna ihop svaret. Låt barnen arbeta i små grupper så att alla får vara med och hitta något.',
+      'Detektivkalaset finns för 6-åringar. Paketet innehåller 20 färdiga lekar och aktiviteter, 20 recept, inbjudan att skriva ut och fylla i, diplom, länk till spellistor, tips på dekorationer samt checklista och körschema.',
+    ],
+  },
+  {
+    slug: 'spokkalas',
+    themes: ['spök'],
+    heading: 'Spökkalas',
+    description: 'Spökkalas för 6-åringar: kalaspaket med lekar, recept, inbjudan och diplom. Ladda ner direkt för 129 kr och skriv ut hemma.',
+    seoHeading: 'Så ordnar du ett spökkalas',
+    paragraphs: [
+      'Ett spökkalas bjuder på lagom mycket spänning för sexåringar som gillar att rysa lite. Det passar extra bra kring Halloween men fungerar hela året. Lakan med hål, ficklampor och lite dämpat ljus gör mycket för stämningen.',
+      'Håll det mysigt snarare än läskigt. Låt spökena vara busiga och snälla, och ha alltid ljuset nära till hands för den som tycker att det blir för mycket. En tydlig ordning från välkomst till tårta gör att alla känner sig trygga.',
+      'Spökkalaset finns för 6-åringar. Paketet innehåller 20 färdiga lekar och aktiviteter, 20 recept, inbjudan att skriva ut och fylla i, diplom, länk till spellistor, tips på dekorationer samt checklista och körschema.',
+    ],
+  },
+  {
+    slug: 'discokalas',
+    themes: ['disco'],
+    heading: 'Discokalas',
+    description: 'Discokalas för 7- och 8-åringar: kalaspaket med lekar, recept, inbjudan och diplom. Ladda ner direkt för 129 kr och skriv ut hemma.',
+    seoHeading: 'Så ordnar du ett discokalas',
+    paragraphs: [
+      'Ett discokalas är för barn som älskar musik och att dansa. Sju- och åttaåringar tycker om att visa upp sina danssteg och tävla lite, och temat kräver nästan ingen förberedelse: släck taklampan, sätt på färgade lampor eller en discokula och höj musiken.',
+      'Varva dans med lugnare stunder så att energin räcker hela kalaset. Dansstopp, egna koreografier och en röd matta när gästerna kommer gör det till en riktig fest. Fråga gärna barnet i förväg vilka låtar som måste spelas.',
+      'Discokalaset finns för 7- och 8-åringar. Paketet innehåller 20 färdiga lekar och aktiviteter, 20 recept, inbjudan att skriva ut och fylla i, diplom, länk till spellistor, tips på dekorationer samt checklista och körschema.',
+    ],
+  },
 ]
 
 export function themePageFor(productTheme: string) {
