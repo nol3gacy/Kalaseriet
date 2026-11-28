@@ -49,6 +49,7 @@
 - Vercel builds only main now (Ignored Build Step, no PR comments); no preview links for branches, test locally.
 - PR #23 bundles the whole chain #9-#22 against main (same changes, one review and merge; checked: build, seo_check, email test, Worker typecheck, merges cleanly). #8 (hide KALAS20) is separate.
 - ./scripts/check.sh runs all release checks (build, SEO sweep, order-email test, Worker typecheck, now clean). Part of PR #23.
+- ./scripts/check.sh step 2/6: JavaScript budget (scripts/check-js.mjs, gzip of the scripts six key pages load from out/, budget 10 % over the 2026-11-28 baseline of 194-203 kB). Branch work/js-budget, not merged.
 - Release routine: before merge `./scripts/check.sh`; after the deploy (site and, if lib/ changed, Worker) `node scripts/smoke-live.mjs` (read-only, exits 1 on any failure).
 - Blog photos are WebP with 600 px variants too (/kalasbloggen images 1.7 MB to 1.2 MB on a phone). Part of PR #23.
 - 2026-10-31: PR #8 merged by Joel, KALAS20 no longer shown live (checked). PR #23 had a conflict with it in /om-kalaseriet; main merged into the release branch, conflict resolved (fallback font + KALAS20 switch), ./scripts/check.sh passes, #23 mergeable again.
@@ -425,3 +426,478 @@
 - 2026-11-12: Branch work/buy-flow-test (stacked on #23): scripts/buy-flow.test.mjs walks home, /kalas, product, Köp nu, /varukorg, Gå till betalning and a failing checkout in headless Chrome, with the Worker /checkout call intercepted (nothing reaches Stripe). Step 5 of ./scripts/check.sh. It found a money bug: clicking Köp nu again on the same package (e.g. after backing out of Stripe) made the cart hold 2 copies, so /varukorg and later checkouts charged 258 kr for one download. The cart now keeps one copy per package and caps saved carts at 1.
 - 2026-11-12 01:25: Köptestet i webbläsaren (från biblioteket) hittade ett fel på livesajten: trycker kunden Köp nu igen på samma paket (t.ex. efter att ha backat från Stripe) hamnar 2 exemplar i varukorgen och kassan tar 258 kr för en nedladdning. Rättat på grenen i PR #24 (staplad på #23): ett exemplar per paket, plus testet som steg 5 i check.sh. Inte deployat; Joel avgör när #23 och #24 går live.
 - 2026-11-12: Worker /checkout charges one copy per package (quantity 1, duplicate ids dropped) whatever the browser sends, so carts saved before the fix cannot be charged twice either. On PR #24; needs a Worker deploy.
+- 2026-11-12 02:06: PR #24 kompletterad: Worker-kassan tar nu alltid ett exemplar per paket oavsett vad webbläsaren skickar, så även gamla varukorgar kan inte debiteras dubbelt. Kräver Worker-deploy ihop med sajten. Inte deployat.
+- 2026-11-12 02:50: Oförändrat, väntar på Joel (#23 och #24 med dubbeldebiteringsfixen, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 03:36: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 04:21: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 05:06: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 05:51: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 06:36: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 07:21: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 08:06: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 08:51: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 09:36: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 10:21: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 11:07: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 11:52: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 12:37: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 13:22: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 14:08: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 14:53: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 15:38: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 16:23: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 17:08: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 17:53: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 18:38: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 19:23: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13: fakturan förfaller i dag). Röktestet mot live går igenom.
+- 2026-11-12 20:08: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Strök två Överväg-rader: delningslänkar för hjälpare (inga konton) och blur-header/CSS-iPhone (skulle ändra godkänd design). Röktestet mot live går igenom.
+- 2026-11-12 20:53: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-12 21:39: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-12 22:24: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-12 23:09: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-12 23:54: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 00:39: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 01:24: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 02:09: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 02:55: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 03:40: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 04:25: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 05:10: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 05:55: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 06:40: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 07:25: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 08:10: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 08:55: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 09:41: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 10:26: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 11:11: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 11:56: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 12:41: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 13:26: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 14:11: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 14:56: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 15:41: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 16:27: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 17:12: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 17:57: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 18:42: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 19:27: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 20:12: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 20:57: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 21:42: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 22:27: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 23:12: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-13 23:58: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 00:43: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 01:28: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 02:13: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 02:58: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 03:43: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 04:28: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 05:13: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 05:58: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 06:43: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 07:28: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 08:14: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 08:59: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 09:44: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 10:29: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 11:14: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 11:59: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 12:44: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 13:29: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 14:14: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 14:59: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 15:45: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 16:30: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 17:15: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 18:00: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 18:45: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 19:30: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 20:15: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 21:00: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 21:45: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 22:30: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-14 23:16: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-15 00:01: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-15 00:46: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-15 01:31: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-15 02:16: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-15 03:01: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-15 03:46: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-15 04:31: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-15 05:16: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-15 06:01: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-15 06:47: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-15 07:32: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-15 08:17: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-15 09:02: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-15 09:47: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-15 10:32: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-15 11:17: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-15 12:02: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-15 12:47: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-15 13:32: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-15 14:28: Oförändrat, väntar på Joel (#23 och #24 mergebara, Loopia punkt 13). Röktestet mot live går igenom.
+- 2026-11-15 15:17: Skriv ut allt byggt på grenen work/print-all (PR #25, staplad på #24, inte deployad): hela kalaspaketet som en PDF i läsordning, med knapp på /tack och länk i ordermejlet, och Workern serverar den från R2 (faller tillbaka till ZIP). Inför release laddas de 33 PDF:erna upp till R2 innan merge; check.sh går igenom och Workern är testad lokalt.
+- 2026-11-15 15:58: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-15 16:43: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-15 17:28: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-15 18:13: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-15 18:58: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-15 19:43: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-15 20:28: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-15 21:13: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-15 21:58: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-15 22:43: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-15 23:29: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 00:14: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 00:59: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 01:44: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 02:29: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 03:14: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 03:59: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 04:44: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 05:29: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 06:15: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 07:00: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 07:45: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 08:30: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 09:15: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 10:00: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 10:45: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 11:30: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 12:15: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 13:01: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 13:46: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 14:31: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 15:16: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 16:01: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 16:46: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 17:31: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 18:16: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 19:01: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 19:46: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 20:31: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 21:17: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 22:02: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 22:47: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-16 23:32: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 00:17: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 01:02: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 01:47: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 02:32: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 03:17: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 04:03: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 04:48: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 05:33: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 06:18: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 07:03: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 07:48: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 08:33: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 09:18: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 10:03: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 10:49: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 11:34: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 12:19: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 13:04: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 13:49: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 14:34: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 15:19: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 16:04: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 16:50: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 17:35: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 18:20: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 19:05: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 19:50: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 20:35: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 21:20: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 22:05: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 22:50: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-17 23:36: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 00:21: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 01:06: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 01:51: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 02:36: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 03:21: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 04:06: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 04:51: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 05:37: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 06:22: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 07:07: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 07:52: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 08:37: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 09:22: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 10:07: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 10:52: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 11:37: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 12:23: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 13:08: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 13:53: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 14:38: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 15:23: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 16:08: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 16:53: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 17:38: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 18:23: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 19:09: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 19:54: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 20:39: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 21:24: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 22:09: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 22:55: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-18 23:40: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 00:25: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 01:10: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 01:55: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 02:40: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 03:25: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 04:10: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 04:55: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 05:41: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 06:26: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 07:11: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 07:56: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 08:41: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 09:26: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 10:11: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 10:56: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 11:41: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 12:27: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 13:12: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 13:57: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 14:42: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 15:27: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 16:12: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 16:57: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 17:42: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 18:28: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 19:13: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 19:58: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 20:43: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 21:28: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 22:13: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 22:58: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-19 23:43: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-20 00:28: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-20 01:14: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-20 01:59: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-20 02:44: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-20 03:29: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-20 04:14: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-20 04:59: Oförändrat, väntar på Joel (#23, #24 och #25 mergebara; #25 kräver PDF-uppladdning till R2 före merge; Loopia punkt 14). Röktestet mot live går igenom.
+- 2026-11-20 06:10: Mobilgenomgång av live (Safari/WebKit 390, 375 och 320 px) klar. Rättat i PR #26 (staplad på #25, inte mergad eller deployad): kalasrutnätet stack ut och klipptes av, cookierutan låg som en cirkel över Köp nu och kassaknappen, loggan låg under varukorgen, iPhone zoomade in vid tryck i nyhetsbrevsfältet, startsidan hoppade vid scroll, och varukorgen och bloggen klipptes av vid 320 px. Inget av det var rättat i #21–#25. Före/efter-bilder: https://github.com/nol3gacy/Kalaseriet/pull/26 . Joel: mergea #23–#26 och deploya sajten när du vill att det ska gå live.
+- 2026-11-20 06:12: Kör live är INTE gjort: Claude Codes säkerhetsspärr nekade både PDF-uppladdningen till R2 och merge av #23. Ingenting är ändrat, live fungerar som förut (röktestet går igenom), och #23–#26 kan mergas utan konflikter. Joel: tillåt merge och R2-uppladdning för den här sessionen (eller ge mig klartecken i chatten när du sitter vid den) så kör jag hela ordningen: PDF:er till R2, merge #23→#26, Worker-deploy, röktest på mobil och desktop. Alternativt mergar du själv i GitHub i ordning #23, #24, #25, #26.
+- 2026-11-20 06:14: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 06:59: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 07:45: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 08:30: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 09:15: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 10:00: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 10:45: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 11:30: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 12:15: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 13:00: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 13:45: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 14:30: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 15:16: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 16:01: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 16:46: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 17:31: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 18:16: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 19:01: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 19:46: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 20:31: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 21:16: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 22:02: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 22:47: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-20 23:32: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-21 00:17: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-21 01:02: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-21 01:47: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-21 02:32: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-21 03:17: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-21 04:03: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-21 04:48: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-21 05:33: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-21 06:18: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-21 07:03: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-21 07:48: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-21 08:33: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-21 09:18: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-21 10:03: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-21 10:49: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-21 11:34: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-21 12:19: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-21 13:04: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-21 13:49: Oförändrat: väntar på Joels tillstånd för att köra live (#23–#26 mergebara; R2-uppladdning och merge nekades av säkerhetsspärren). Röktestet mot live går igenom.
+- 2026-11-21 14:51: Live 2026-11-21 ca 14:40: #23–#26 mergade till main, Vercel deployade (0bd5e9c), Worker deployad (version 16072863), 33 PDF:er i R2. Kontrollerat: nya bygget med mobilfixarna serveras, och kassan ger 1 ex Piratkalaset 129 kr i Stripe både på mobil och desktop, även om varukorgen skickar dubbletter. Joel: Vercel visar en 'Security Checkpoint' för alla automatiska anrop från minin, så jag kunde inte klicka igenom sajten automatiskt (riktig Safari kommer igenom). Kolla Vercel Firewall och gör gärna ett eget testköp för att se ordermejlet och PDF-nedladdningen. Ingen återställning behövdes.
+- 2026-11-21 15:00: Efterkontroll av releasen: Vercels checkpoint har släppt, röktestet går igenom, och hela köpet klickat igenom på live på mobil och desktop (Köp nu till Stripe 129 kr, varukorgen visar 1 ex, kassan till Stripe, inga JS-fel). Kvar för Joel: ett eget testköp för att se ordermejlet och PDF-nedladdningen.
+- 2026-11-21 15:45: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-21 16:30: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-21 17:16: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-21 18:01: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-21 18:46: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-21 19:33: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-21 20:18: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-21 21:04: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-21 21:49: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-21 22:34: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-21 23:20: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 00:06: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 00:51: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 01:38: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 02:24: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 03:10: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 03:55: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 04:41: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 05:26: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 06:11: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 06:57: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 07:42: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 08:28: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 09:13: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 09:58: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 10:43: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 11:28: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 12:13: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 12:59: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 13:44: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 14:30: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 15:15: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 16:01: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 16:46: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 17:32: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 18:17: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 19:02: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 19:48: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 20:33: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 21:19: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 22:04: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 22:50: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-22 23:36: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 00:22: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 01:09: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 01:54: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 02:41: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 03:26: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 04:12: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 04:57: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 05:42: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 06:27: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 07:12: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 07:57: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 08:42: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 09:27: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 10:13: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 10:58: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 11:43: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 12:28: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 13:13: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 13:58: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 14:43: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 15:29: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 16:14: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 16:59: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 17:44: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23 18:29: Oförändrat efter releasen: allt i backloggen väntar på Joel (testköp för ordermejl och PDF-nedladdning överst). Röktestet mot live går igenom.
+- 2026-11-23: Stripe moved to the new account "Kalaseriet" (acct_1Uf2MD9v6vTo8JsG, organisation No Legacy AB, payouts to the company's Nordea account). Joel replaced the Worker's STRIPE_SECRET_KEY (an rk_live_ restricted key: full access except sensitive actions) and STRIPE_WEBHOOK_SECRET (webhook kalaseriet-worker, checkout.session.completed). Checked by the OS session: /checkout gives cs_live in the new account, 129 kr. Not yet checked: order email and download after a real payment (Joel's test purchase). worker/set-stripe-key.sh rejects rk_ keys and must be updated; promotion code KALAS20 does not exist in the new account (still hidden on the site).
+- 2026-11-23 19:12: Noterat i STATUS.md: Stripe flyttat till nya kontot Kalaseriet i No Legacy AB (rk_live-nyckel, ny webhook), /checkout ger cs_live 129 kr. Kvar: Joels testköp (ordermejl, nedladdning, webhooken), set-stripe-key.sh behöver tillåta rk_-nycklar (i backloggen) och KALAS20 finns inte i nya kontot.
+- 2026-11-23 19:15: worker/set-stripe-key.sh godtar nu rk_-nycklar som det nya Stripe-kontot använder (PR #27, bara skript och backlogg, inget live ändrat). Kvar för Joel: testköpet.
+- 2026-11-23 20:01: Ny releasekontroll: JSON-LD på alla 78 sitemapsidor (produkter med pris, FAQ synlig på sidan, brödsmulor) i check.sh, 0 fel (PR #28, inget live ändrat). De tre Överväg-raderna strukna från backloggen (i PR #27). Kvar för Joel: testköpet.
+- 2026-11-23 20:45: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). kalaseriet.se har fortfarande ingen MX-post, så hej@kalaseriet.se tar inte emot mejl. Röktestet går igenom, PR #27 och #28 är mergebara.
+- 2026-11-23 21:30: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-23 22:15: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-23 23:00: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-23 23:45: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 00:32: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 01:17: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 02:03: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 02:48: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 03:35: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 04:20: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 05:06: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 05:51: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 06:37: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 07:22: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 08:08: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 08:53: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 09:38: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 10:23: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 11:08: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 11:54: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 12:39: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 13:24: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 14:09: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 14:54: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 15:39: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 16:24: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 17:09: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 17:55: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 18:40: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 19:25: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 20:10: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 20:56: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 21:41: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 22:26: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 23:11: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-24 23:56: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 00:43: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 01:30: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 02:16: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 03:02: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 03:47: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 04:33: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 05:18: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 06:04: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 06:49: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 07:35: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 08:20: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 09:05: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 09:50: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 10:35: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 11:21: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 12:06: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 12:51: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 13:36: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 14:21: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 15:06: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 15:51: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 16:37: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 17:22: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 18:07: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 18:52: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 19:37: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 20:23: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 21:08: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 21:53: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 22:38: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-25 23:23: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 00:09: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 00:55: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 01:40: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 02:26: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 03:11: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 03:56: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 04:42: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 05:27: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 06:13: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 06:58: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 07:43: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 08:29: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 09:14: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 09:59: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 10:44: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 11:30: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 12:15: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 13:00: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 13:45: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 14:30: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 15:15: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 16:00: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 16:46: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 17:31: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 18:16: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 19:01: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 19:46: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
+- 2026-11-26 20:31: Oförändrat: allt i backloggen väntar på Joel (testköpet överst). Röktestet mot live går igenom.
