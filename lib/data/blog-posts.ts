@@ -29,6 +29,226 @@ export function isoDate(date: string): string {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'tema-vilda-vastern-kalas',
+    title: 'Vilda västern-kalas: Guide till ranchen, lekar och meny',
+    summary: 'Så gör du ett vilda västern-kalas för 5-åringar, med saloon, cowboylekar och mat kring lägerelden.',
+    body: `<h2>Ett vilda västern-kalas gör gästerna till cowboys och cowgirls för en dag. Femåringar älskar att rida på käpphästar, leta guld och hålla ordning i stan som sheriff. Här är vår guide till en dag på ranchen.</h2>
+<h3>Stämningen</h3><p>Brunt, rött och rutigt. En "saloon" med skylt vid dörren, höbalar av kuddar och filtar, rutiga dukar på bordet och en "Efterlyst"-affisch med födelsedagsbarnets foto.</p>
+<h3>Inbjudningar</h3><p>Gör inbjudan som en efterlysningsaffisch: "Efterlyst: cowboys och cowgirls till kalas", med tid, plats och en belöning i form av tårta.</p>
+<h3>Utklädnad</h3><p>En hatt, en scarf runt halsen och en sheriffstjärna av guldpapper. Stjärnorna kan gästerna klippa själva när de kommer.</p>
+<h3>Lekar i prioritetsordning</h3>
+<ul>
+<li><strong>Guldletningen</strong>: guldmålade stenar eller chokladpengar gömmer sig i sandlådan eller en låda med ris, och barnen vaskar fram dem.</li>
+<li><strong>Käpphästracet</strong>: en kort bana runt möblerna på käpphäst eller med en pinne mellan benen.</li>
+<li><strong>Lassokastet</strong>: kasta ringar av rep eller pappersringar över flaskor eller stolsben.</li>
+<li><strong>Lägerelden</strong>: alla sätter sig runt en "eld" av ficklampor och rött papper, sjunger och äter tårta.</li>
+</ul>
+<h3>Maten</h3><p>Korv med bröd, "cowboybönor" i små skålar, majskolvar, saft i plastmuggar och en tårta formad som en cowboyhatt eller med en sheriffstjärna.</p>
+<h3>Kalaspåsen</h3><p>Sheriffstjärnan, några chokladpengar och ett diplom som "Stans bästa sheriff".</p>
+<p><a href="/kalas/tema/vilda-vastern-kalas">Vilda västern-kalaset finns för 5-åringar</a> med 20 färdiga lekar och aktiviteter, 20 recept, inbjudan, diplom, spellistor, dekorationstips och körschema.</p>`,
+    category: 'Tema-guide',
+    date: '28 november 2026',
+    imageUrl: '/wf/images/covers/vilda-vastern-kalaset-for-5-aringar.jpg',
+  },
+  {
+    slug: 'tema-filmkvallskalas',
+    title: 'Filmkvällskalas: Guide till biografen, lekar och meny',
+    summary: 'Så gör du ett filmkvällskalas för 7- och 8-åringar, med en egen biograf hemma, lekar före filmen och popcorn.',
+    body: `<h2>Ett filmkvällskalas är ett lugnare kalas för sju- och åttaåringar som gillar att mysa. Det passar när det är mörkt ute, i en mindre lägenhet eller som ett sovkalas. Här är vår guide till en egen biograf hemma.</h2>
+<h3>Stämningen</h3><p>Filtar och kuddar på golvet framför skärmen, ljusslingor, en biljettkassa vid dörren och en "kiosk" där gästerna hämtar popcorn och dricka.</p>
+<h3>Inbjudningar</h3><p>Gör inbjudan som en biobiljett med rad och plats. Välj filmen i förväg tillsammans med barnet, kontrollera åldersgränsen och skriv gärna vilken film det blir.</p>
+<h3>Utklädnad</h3><p>Mjukisbyxor och favoritfilt räcker. Vill ni ha en röd matta kan gästerna komma uppklädda som filmstjärnor.</p>
+<h3>Lekar i prioritetsordning</h3>
+<ul>
+<li><strong>Röda mattan</strong>: gästerna går in på en röd handduk eller filt och poserar för fotograferna.</li>
+<li><strong>Gissa filmen</strong>: en i taget mimar en känd barnfilm medan de andra gissar.</li>
+<li><strong>Filmljud</strong>: någon spelar upp kända ljud och melodier, och laget som först säger vilken film de kommer från får poäng.</li>
+<li><strong>Premiären</strong>: biljetterna rivs, ljuset släcks och filmen börjar. Tårtan kan bli paus mitt i filmen.</li>
+</ul>
+<h3>Maten</h3><p>Popcorn i strutar, minipizzor eller tacos innan filmen, frukt i bitar, saft och en tårta formad som en filmrulle eller en popcornstrut.</p>
+<h3>Kalaspåsen</h3><p>Biobiljetten som minne, en liten påse godis eller popcorn och ett diplom som "Kvällens filmkritiker".</p>
+<p><a href="/kalas/tema/filmkvallskalas">Filmkvällskalaset finns för 7- och 8-åringar</a> med 20 färdiga lekar och aktiviteter, 20 recept, inbjudan, diplom, spellistor, dekorationstips och körschema.</p>`,
+    category: 'Tema-guide',
+    date: '28 november 2026',
+    imageUrl: '/wf/images/covers/filmkvallskalaset-for-7-8-aringar.jpg',
+  },
+  {
+    slug: 'tema-konstnarskalas',
+    title: 'Konstnärskalas: Guide till ateljén, skapande och meny',
+    summary: 'Så gör du ett konstnärskalas för 7- och 8-åringar, med egen ateljé, konstlekar och en vernissage på slutet.',
+    body: `<h2>På ett konstnärskalas får gästerna skapa egna konstverk att ta med hem. Temat passar kreativa sju- och åttaåringar och fungerar lika bra för barn som inte gillar att tävla. Här är vår guide till en ateljé och en vernissage hemma.</h2>
+<h3>Stämningen</h3><p>Plastduk på bordet, staffli av en kartong, burkar med penslar och färg, och ett snöre med klädnypor där konstverken torkar. Färgglada fläckar av papper på väggarna sätter stämningen.</p>
+<h3>Inbjudningar</h3><p>Skriv inbjudan som en inbjudan till en vernissage: "Du är inbjuden att ställa ut på Galleri [barnets namn]". Be gästerna ha kläder som får bli kladdiga.</p>
+<h3>Utklädnad</h3><p>En gammal skjorta som målarrock och en basker av svart papper eller filt. Klart.</p>
+<h3>Lekar i prioritetsordning</h3>
+<ul>
+<li><strong>Stafettmålningen</strong>: alla målar på samma stora papper, en i taget, och får bara lägga till en sak per tur.</li>
+<li><strong>Blind teckning</strong>: rita en kompis utan att titta på pappret. Resultaten blir roliga och ingen kan misslyckas.</li>
+<li><strong>Konstjakten</strong>: barnen letar efter föremål i en viss färg i rummet och gör ett collage av dem.</li>
+<li><strong>Vernissagen</strong>: alla konstverk hängs upp, gästerna går runt med saft i plastglas och varje konstnär får berätta om sitt verk.</li>
+</ul>
+<h3>Maten</h3><p>Smörgåsar i form av paletter med grönsaker som färgklickar, fruktspett i regnbågens färger, saft och en tårta där barnen själva får dekorera med strössel och glasyr.</p>
+<h3>Kalaspåsen</h3><p>Konstverket barnet gjorde, en liten pensel eller några kritor och ett diplom som "Kalasets konstnär".</p>
+<p><a href="/kalas/tema/konstnarskalas">Konstnärskalaset finns för 7- och 8-åringar</a> med 20 färdiga lekar och aktiviteter, 20 recept, inbjudan, diplom, spellistor, dekorationstips och körschema.</p>`,
+    category: 'Tema-guide',
+    date: '28 november 2026',
+    imageUrl: '/wf/images/covers/konstnarskalaset-for-7-8-aringar.jpg',
+  },
+  {
+    slug: 'tema-pysselkalas',
+    title: 'Pysselkalas: Guide till pysselstationer, lekar och meny',
+    summary: 'Så gör du ett pysselkalas för 7- och 8-åringar, med pysselstationer, lekar emellan och en kalaspåse de gjort själva.',
+    body: `<h2>Ett pysselkalas är för barn som tycker om att göra saker med händerna. Sju- och åttaåringar klarar mer avancerade pyssel och blir stolta över det de gjort. Här är vår guide till ett kalas med pysselstationer.</h2>
+<h3>Stämningen</h3><p>Ett bord per pysselstation med allt material framplockat i lådor eller muggar. Skyltar med vad som görs vid varje station hjälper barnen att gå runt själva.</p>
+<h3>Inbjudningar</h3><p>Gör inbjudan som ett litet pyssel: ett vikt kort med något att klippa ut eller färglägga. Skriv att gästerna får ta med sig allt de gör hem.</p>
+<h3>Utklädnad</h3><p>Ingen utklädnad behövs, men ett förkläde eller en gammal skjorta skyddar kläderna mot lim och färg.</p>
+<h3>Lekar i prioritetsordning</h3>
+<ul>
+<li><strong>Pysselstationerna</strong>: till exempel armband av pärlor, egna pins av kartong och papperstrolldjur. Barnen går runt i sin egen takt.</li>
+<li><strong>Pappersflygtävlingen</strong>: alla viker ett pappersflygplan, och flygplanen tävlar om längst flygtur.</li>
+<li><strong>Byggutmaningen</strong>: i lag bygger barnen det högsta tornet av sugrör och tejp på fem minuter.</li>
+<li><strong>Utställningen</strong>: alla visar vad de gjort innan det är dags för tårta.</li>
+</ul>
+<h3>Maten</h3><p>Små mackor och grönsaker som går att äta med en hand, popcorn i strutar barnen pysslat själva, saft och en tårta som barnen dekorerar tillsammans.</p>
+<h3>Kalaspåsen</h3><p>Allt barnet har pysslat, en påse att bära det i som de dekorerat själva och ett diplom som "Pysselmästare".</p>
+<p><a href="/kalas/tema/pysselkalas">Pysselkalaset finns för 7- och 8-åringar</a> med 20 färdiga lekar och aktiviteter, 20 recept, inbjudan, diplom, spellistor, dekorationstips och körschema.</p>`,
+    category: 'Tema-guide',
+    date: '28 november 2026',
+    imageUrl: '/wf/images/covers/pysselkalaset-for-7-8-aringar.jpg',
+  },
+  {
+    slug: 'tema-detektivkalas',
+    title: 'Detektivkalas: Guide till mysteriet, lekar och meny',
+    summary: 'Så gör du ett detektivkalas för 6-åringar, med ett mysterium att lösa, ledtrådslekar och mat för små spanare.',
+    body: `<h2>På ett detektivkalas löser gästerna ett mysterium tillsammans. Temat passar nyfikna sexåringar som gillar gåtor, ledtrådar och att leta. Här är vår guide till ett fall som hela kalaset hjälps åt att lösa.</h2>
+<h3>Stämningen</h3><p>Ett detektivkontor hemma: en skrivbordslampa, avspärrningsband av papper vid "brottsplatsen", fotspår av papper på golvet och en anslagstavla där ledtrådarna sätts upp under kalaset.</p>
+<h3>Inbjudningar</h3><p>Skriv inbjudan som ett hemligt uppdrag: "Detektiver sökes, ett mysterium måste lösas". Skriv tid och plats i en enkel kod som barnet och föräldrarna får knäcka tillsammans.</p>
+<h3>Utklädnad</h3><p>En hatt, ett förstoringsglas och ett detektivkort med namn och foto, som gästerna kan fylla i när de kommer.</p>
+<h3>Lekar i prioritetsordning</h3>
+<ul>
+<li><strong>Det försvunna föremålet</strong>: något har försvunnit från kalasbordet, kanske tårtljusen. Ledtrådar gömda i rummet leder fram till var det finns.</li>
+<li><strong>Fingeravtrycken</strong>: barnen gör sina fingeravtryck med stämpeldyna och jämför dem med förstoringsglaset.</li>
+<li><strong>Vad har ändrats?</strong>: barnen tittar på ett bord med saker, går ut, och när de kommer in har en sak flyttats eller försvunnit.</li>
+<li><strong>Fallet är löst</strong>: detektiverna samlas, berättar hur de löste fallet och får sitt diplom, sedan tårta.</li>
+</ul>
+<h3>Maten</h3><p>Smörgåsar utskurna som förstoringsglas, "bevispåsar" med popcorn eller frukt, saft och en tårta med fotspår av glasyr.</p>
+<h3>Kalaspåsen</h3><p>Ett litet förstoringsglas, detektivkortet barnet gjorde och ett diplom som "Mästerdetektiv".</p>
+<p><a href="/kalas/tema/detektivkalas">Detektivkalaset finns för 6-åringar</a> med 20 färdiga lekar och aktiviteter, 20 recept, inbjudan, diplom, spellistor, dekorationstips och körschema.</p>`,
+    category: 'Tema-guide',
+    date: '28 november 2026',
+    imageUrl: '/wf/images/covers/detektivkalaset-for-6-aringar.jpg',
+  },
+  {
+    slug: 'tema-spokkalas',
+    title: 'Spökkalas: Guide till mysigt rysliga lekar och meny',
+    summary: 'Så gör du ett spökkalas för 6-åringar, med lagom mycket spänning, spöklekar och mat i svart och orange.',
+    body: `<h2>Ett spökkalas bjuder på lagom mycket spänning för sexåringar som gillar att rysa lite. Det passar extra bra kring Halloween men fungerar hela året. Här är vår guide till ett kalas som är mer mysigt än läskigt.</h2>
+<h3>Stämningen</h3><p>Dämpat ljus, ficklampor och ljusslingor. Spöken av vita sopsäckar eller lakan, spindelnät av bomull i hörnen och orange och svarta ballonger. Ha alltid taklampan nära till hands för den som tycker att det blir för mörkt.</p>
+<h3>Inbjudningar</h3><p>Skriv inbjudan som en hälsning från ett snällt spöke som bjuder in till sitt slott. Skriv gärna att gästerna får komma utklädda.</p>
+<h3>Utklädnad</h3><p>Ett lakan med hål, en häxhatt, en mantel eller lite ansiktsmålning. Det viktiga är att det är roligt, inte att det är otäckt.</p>
+<h3>Lekar i prioritetsordning</h3>
+<ul>
+<li><strong>Spökjakten</strong>: små pappersspöken är gömda i rummet och barnen letar med ficklampor.</li>
+<li><strong>Mumien</strong>: barnen lindar in varandra i toapapper i par. Snabbast och snyggast mumie vinner en applåd.</li>
+<li><strong>Spöket kommer</strong>: som "Under hökens vingar": spöket försöker fånga de andra när de springer över golvet.</li>
+<li><strong>Spökhistorien</strong>: alla samlas med ficklampor och en vuxen berättar en kort, snäll spökhistoria innan tårtan.</li>
+</ul>
+<h3>Maten</h3><p>Bananspöken med ögon av russin, mandariner som pumpor, korv inlindad som mumier i smördeg och en svart eller orange tårta med spöken av maräng.</p>
+<h3>Kalaspåsen</h3><p>En liten ficklampa eller ett självlysande armband, några spökklistermärken och ett diplom som "Modig spökjägare".</p>
+<p><a href="/kalas/tema/spokkalas">Spökkalaset finns för 6-åringar</a> med 20 färdiga lekar och aktiviteter, 20 recept, inbjudan, diplom, spellistor, dekorationstips och körschema.</p>`,
+    category: 'Tema-guide',
+    date: '28 november 2026',
+    imageUrl: '/wf/images/covers/spokkalaset-for-6-aringar.jpg',
+  },
+  {
+    slug: 'tema-djungelkalas',
+    title: 'Djungelkalas: Guide till regnskog, djurlekar och meny',
+    summary: 'Så gör du ett djungelkalas för 4-åringar, med en regnskog hemma, djurlekar och mat för små upptäcktsresande.',
+    body: `<h2>På ett djungelkalas blir vardagsrummet en regnskog full av djur. Temat passar fyraåringar som gillar att röra sig, härma djurläten och leta efter saker. Här är vår guide till en expedition genom djungeln.</h2>
+<h3>Stämningen</h3><p>Grönt överallt: gröna band eller crêpepapper från taket som lianer, gröna ballonger och gosedjur som apor, ormar och tigrar gömda i rummet. En filt över ett bord blir en grotta att krypa in i.</p>
+<h3>Inbjudningar</h3><p>Skriv inbjudan som en kallelse till en djungelexpedition och be gästerna tala om vilket djur de tycker mest om. Det djuret kan sedan dyka upp i lekarna.</p>
+<h3>Utklädnad</h3><p>Djuröron av papper på ett diadem, ansiktsmålning med morrhår eller tigerränder och en kikare av två toarullar räcker gott.</p>
+<h3>Lekar i prioritetsordning</h3>
+<ul>
+<li><strong>Djurjakten</strong>: gosedjur är gömda i rummet och barnen letar tillsammans. Varje djur som hittas får ett läte som alla härmar.</li>
+<li><strong>Lianbanan</strong>: barnen kryper under band som hänger från stolar och bord och svingar sig fram som apor, utan att riva ner några lianer.</li>
+<li><strong>Härma djuret</strong>: en vuxen visar ett djurkort och alla rör sig som det djuret tills musiken stannar.</li>
+<li><strong>Vattenhålet</strong>: en lugn stund där alla djur samlas, en kort saga om djungeln och sedan tårta.</li>
+</ul>
+<h3>Maten</h3><p>Fruktspett i djungelns färger, bananer, små smörgåsar utskurna som djur, vatten i egna flaskor och en grön tårta med djur av marsipan eller plast.</p>
+<h3>Kalaspåsen</h3><p>Ett litet gosedjur eller djurfigur, djurklistermärken och ett diplom som "Modig djungelforskare".</p>
+<p><a href="/kalas/tema/djungelkalas">Djungelkalaset finns för 4-åringar</a> med 20 färdiga lekar och aktiviteter, 20 recept, inbjudan, diplom, spellistor, dekorationstips och körschema.</p>`,
+    category: 'Tema-guide',
+    date: '28 november 2026',
+    imageUrl: '/wf/images/covers/djungelkalaset-for-4-aringar.jpg',
+  },
+  {
+    slug: 'tema-ninjakalas',
+    title: 'Ninjakalas: Guide till ninjaskola, lekar och meny',
+    summary: 'Så gör du ett ninjakalas för 6-åringar, med ninjaskola, smyglekar och mat för smidiga krigare.',
+    body: `<h2>Ett ninjakalas är för barn som vill vara snabba, smidiga och tysta som skuggor. Temat ger gott om rörelse och passar en livlig grupp sexåringar. Här är vår guide till en dag i ninjaskolan.</h2>
+<h3>Stämningen</h3><p>Svart, rött och en färg per gäst. Häng upp papperslyktor, lägg ut mattor eller madrasser som träningsyta och sätt upp en tavla där varje ninjas klarade prov bockas av.</p>
+<h3>Inbjudningar</h3><p>Skriv inbjudan som ett hemligt meddelande till ninjaskolans nya elever, gärna med en ledtråd som måste läsas i en spegel.</p>
+<h3>Utklädnad</h3><p>Ett pannband i barnets egen färg räcker för att bli ninja. Låt gästerna få sitt pannband vid dörren, så är alla utklädda från start.</p>
+<h3>Lekar i prioritetsordning</h3>
+<ul>
+<li><strong>Smygprovet</strong>: barnen ska smyga fram till en vuxen som står med ryggen till. Hör hon något vänder hon sig om och alla fryser.</li>
+<li><strong>Laserbanan</strong>: snören eller band spänns kors och tvärs i en korridor, och ninjorna tar sig igenom utan att nudda.</li>
+<li><strong>Balansprovet</strong>: gå längs ett rep på golvet med en ärtpåse på huvudet.</li>
+<li><strong>Ninjaexamen</strong>: varje barn visar sitt bästa ninjasteg och får sitt diplom, sedan tårta.</li>
+</ul>
+<h3>Maten</h3><p>Små risbollar eller sushi-liknande rullar av smörgåsbröd, gurkstavar med dipp, ätpinnar att öva med och en tårta med ett ninjapannband av marsipan.</p>
+<h3>Kalaspåsen</h3><p>Pannbandet barnet bar på kalaset, några klistermärken och ett diplom som "Utexaminerad ninja".</p>
+<p><a href="/kalas/tema/ninjakalas">Ninjakalaset finns för 6-åringar</a> med 20 färdiga lekar och aktiviteter, 20 recept, inbjudan, diplom, spellistor, dekorationstips och körschema.</p>`,
+    category: 'Tema-guide',
+    date: '28 november 2026',
+    imageUrl: '/wf/images/covers/ninjakalaset-for-6-aringar.jpg',
+  },
+  {
+    slug: 'tema-prinsesskalas',
+    title: 'Prinsesskalas: Guide till slott, lekar och kunglig meny',
+    summary: 'Så gör du ett prins- och prinsesskalas för 4-åringar, med kronor, slottslekar och en festmåltid för hela hovet.',
+    body: `<h2>Ett prins- och prinsesskalas är för barn som drömmer om slott, kronor och sagor. Här är vår guide till en dag på slottet, där både prinsar och prinsessor är välkomna.</h2>
+<h3>Stämningen</h3><p>Guld, rosa, lila eller kungsblått, välj två färger och håll dig till dem. En "tron" av en stol med en filt över, en röd matta av en handduk vid dörren och girlanger med små flaggor gör vardagsrummet till en slottssal.</p>
+<h3>Inbjudningar</h3><p>Skriv inbjudan som ett kungligt brev: "Du är inbjuden till slottet". Skriv gärna att alla får komma utklädda till prins, prinsessa, riddare eller drake, så känner sig ingen utanför.</p>
+<h3>Utklädnad</h3><p>Kronor av guldpapper kan gästerna göra själva när de kommer, det blir både välkomstaktivitet och utklädnad. En mantel av ett tygstycke räcker långt.</p>
+<h3>Lekar i prioritetsordning</h3>
+<ul>
+<li><strong>Kronverkstaden</strong>: barnen dekorerar sina egna kronor med klistermärken och glitter när de kommer, så har alla något att göra medan resten anländer.</li>
+<li><strong>Kungen/drottningen säger</strong>: som "Simon säger", fast med kungliga order som att niga, buga eller rida runt på en käpphäst.</li>
+<li><strong>Rädda draken</strong>: leta efter en gosedjursdrake som har gömt sig i slottet. Den som hittar den får gömma den nästa gång.</li>
+<li><strong>Balen</strong>: dansstopp till musik, där alla fryser som statyer när musiken tystnar.</li>
+</ul>
+<h3>Maten</h3><p>En "kunglig festmåltid" med små smörgåsar utskurna som kronor, fruktspett som trollstavar, saft i "bägare" och en tårta med en krona på toppen.</p>
+<h3>Kalaspåsen</h3><p>Kronan barnet gjorde själv, ett litet smycke eller en ring och ett diplom som "Hedersgäst på slottet".</p>
+<p><a href="/kalas/tema/prinsesskalas">Prins &amp; Prinsesskalaset finns för 4-åringar</a> med 20 färdiga lekar och aktiviteter, 20 recept, inbjudan, diplom, spellistor, dekorationstips och körschema.</p>`,
+    category: 'Tema-guide',
+    date: '28 november 2026',
+    imageUrl: '/wf/images/covers/prins-prinsesskalaset-for-4-aringar.jpg',
+  },
+  {
+    slug: 'tema-discokalas',
+    title: 'Discokalas: Guide till dansgolv, lekar och festmeny',
+    summary: 'Så gör du ett discokalas för 7- och 8-åringar, med dansgolv, danslekar och mat som orkar hela kvällen.',
+    body: `<h2>Ett discokalas är för barn som älskar musik och att dansa. Sju- och åttaåringar gillar att visa upp sina danssteg, och temat kräver nästan ingen förberedelse. Här är vår guide till ett dansgolv hemma.</h2>
+<h3>Stämningen</h3><p>Släck taklampan och använd färgade lampor, ljusslingor eller en discokula. Flytta undan möblerna så att det blir ett riktigt dansgolv, och ha en lugnare hörna med kuddar för den som behöver pausa.</p>
+<h3>Inbjudningar</h3><p>Skriv inbjudan som en biljett till kvällens disco och be varje gäst skriva sin favoritlåt på svarstalongen. Då har du spellistan klar och alla väntar på sin låt.</p>
+<h3>Utklädnad</h3><p>Glitter, paljetter, solglasögon och neonfärger. Den som vill kan klä ut sig till sin favoritartist.</p>
+<h3>Lekar i prioritetsordning</h3>
+<ul>
+<li><strong>Dansstopp</strong>: alla dansar tills musiken tystnar och fryser då som statyer. Den som rör sig hjälper till som domare nästa omgång.</li>
+<li><strong>Spegeldansen</strong>: barnen dansar två och två, den ena leder och den andra härmar, sedan byter de.</li>
+<li><strong>Gruppens koreografi</strong>: låt barnen hitta på en kort dans i små lag och visa den för de andra. Applåder till alla.</li>
+<li><strong>Röda mattan</strong>: varje gäst går ut på "scenen" och poserar medan de andra är fotografer.</li>
+</ul>
+<h3>Maten</h3><p>Mat som går att äta mellan danserna: minipizzor, grönsaksstavar med dipp, popcorn, mycket vatten och en tårta med strössel i alla färger.</p>
+<h3>Kalaspåsen</h3><p>Ett självlysande armband, ett par roliga solglasögon och ett diplom som "Kvällens dansare".</p>
+<p><a href="/kalas/tema/discokalas">Discokalaset finns för 7- och 8-åringar</a> med 20 färdiga lekar och aktiviteter, 20 recept, inbjudan, diplom, spellistor, dekorationstips och körschema.</p>`,
+    category: 'Tema-guide',
+    date: '28 november 2026',
+    imageUrl: '/wf/images/covers/discokalaset-for-7-8-aringar.jpg',
+  },
+  {
     slug: 'tema-aventyrskalas',
     title: 'Äventyrskalas: Guide till karta, lekar och meny',
     summary: 'Så gör du ett äventyrskalas för 4- och 5-åringar, med skattkarta, upptäcktsfärd och mat för små upptäckare.',
@@ -440,6 +660,16 @@ const POST_OFFERS: Record<string, PostOffer> = {
   'tema-sportkalas': { label: 'Alla sportkalas', href: '/kalas/tema/sportkalas' },
   'tema-vetenskapskalas': { label: 'Alla vetenskapskalas', href: '/kalas/tema/vetenskapskalas' },
   'tema-aventyrskalas': { label: 'Alla äventyrskalas', href: '/kalas/tema/aventyrskalas' },
+  'tema-prinsesskalas': { label: 'Alla prinsesskalas', href: '/kalas/tema/prinsesskalas' },
+  'tema-discokalas': { label: 'Alla discokalas', href: '/kalas/tema/discokalas' },
+  'tema-djungelkalas': { label: 'Alla djungelkalas', href: '/kalas/tema/djungelkalas' },
+  'tema-ninjakalas': { label: 'Alla ninjakalas', href: '/kalas/tema/ninjakalas' },
+  'tema-detektivkalas': { label: 'Alla detektivkalas', href: '/kalas/tema/detektivkalas' },
+  'tema-spokkalas': { label: 'Alla spökkalas', href: '/kalas/tema/spokkalas' },
+  'tema-vilda-vastern-kalas': { label: 'Alla vilda västern-kalas', href: '/kalas/tema/vilda-vastern-kalas' },
+  'tema-filmkvallskalas': { label: 'Alla filmkvällskalas', href: '/kalas/tema/filmkvallskalas' },
+  'tema-konstnarskalas': { label: 'Alla konstnärskalas', href: '/kalas/tema/konstnarskalas' },
+  'tema-pysselkalas': { label: 'Alla pysselkalas', href: '/kalas/tema/pysselkalas' },
   'tema-safarikalas': { label: 'Alla safarikalas', href: '/kalas/tema/safarikalas' },
   'sa-skapar-du-en-magisk-skattjakt-till-barnkalaset': { label: 'Piratkalas med skattjakt-känsla', href: '/kalas/tema/piratkalas' },
   'lekar-for-6-aringar': { label: 'Kalas för 6-åringar', href: '/kalas/6-aringar' },

@@ -30,7 +30,9 @@ export async function generateMetadata({ params }: { params: Promise<{ tema: str
   const data = load((await params).tema)
   if (!data) return {}
   const { page, products, path } = data
-  const title = `${page.heading} – ${products.length} kalaspaket med lekar & recept`
+  const title = products.length === 1
+    ? `${page.heading} – kalaspaket med lekar & recept`
+    : `${page.heading} – ${products.length} kalaspaket med lekar & recept`
   return {
     title,
     description: page.description,

@@ -4,12 +4,12 @@ import { buildOrderEmail } from '../lib/email.ts'
 const items = [
   { productId: 'p01', name: 'Piratkalaset för 4-åringar', downloadUrl: 'https://example.invalid/dl1' },
   { productId: 'p11', name: 'Piratkalaset för 5-åringar', downloadUrl: 'https://example.invalid/dl2' },
-  { productId: 'p18', name: 'Detektivkalaset för 6-åringar', downloadUrl: 'https://example.invalid/dl3' },
+  { productId: 'p99', name: 'Testkalaset för 6-åringar', downloadUrl: 'https://example.invalid/dl3' }, // no theme page, so no guide
 ]
 const { html, text } = buildOrderEmail(items, 'https://kalaseriet.se/tack?session_id=x')
 assert.equal((html.match(/Ladda ner ›/g) || []).length, 3, 'one button per item')
 assert.equal((html.match(/guide till piratkalas/g) || []).length, 1, 'two ages of one theme give one guide link')
-assert.ok(!/detektiv/i.test(html.split('Så här gör du')[1]), 'no guide link for a theme without a guide')
+assert.ok(!/testkalas/i.test(html.split('Så här gör du')[1]), 'no guide link for a theme without a guide')
 assert.ok(html.includes('https://kalaseriet.se/kalasbloggen/tema-piratkalas'), 'absolute guide URL')
 assert.ok(html.includes('Öppna din ordersida') && !html.includes('orderssida'), 'typo fixed')
 assert.ok(text.includes('Piratkalaset för 4-åringar: https://example.invalid/dl1') && text.includes('https://kalaseriet.se/faq'), 'text part has links')
