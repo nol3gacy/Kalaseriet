@@ -4,6 +4,7 @@ Top item next. Keep 5–15 items, ordered by what brings paying customers closer
 Live site with real customers: work on a branch, never deploy, propose to Joel.
 
 1. Joel: PR #29 (stacked on #27): 20 theme landing pages instead of 10 and a blog guide for every theme (20), JS budget in check.sh. The order email links the new guides after a Worker deploy. Review and merge when you want them live.
+1b. Joel: PR #30 (from main, independent of #29): 'Ingen skrivare? Tryck med oss (Kommer snart)' under the buy steps on every product page, as Joel asked 2026-12-20. Teaser only, no link. Merge when you want it live.
 2. Joel, housekeeping: open PRs #10 and #12-#22 are already fully in main (checked 2026-11-28: each head commit is an ancestor of origin/main, they went live via #23). Close them on GitHub (or say so and I close them; closing was blocked for me).
 3. Joel, after go-live 2026-11-21: one real test purchase to confirm the new order email (PDF link, guides) and the PDF download, the only part not testable without paying. Live click-through checked 15:05 (390 px Safari engine and desktop Chrome): Köp nu -> Stripe 129 kr, cart badge 1, /varukorg 1 row 129 kr, checkout -> Stripe, no JS errors. The Vercel "Security Checkpoint" that blocked automated clients from the mini around 14:40 had lifted by 15:00. Since 2026-11-23 Stripe is the new account (No Legacy AB): the test purchase also confirms the new webhook secret.
 4. (Blocked: needs real review data from Joel) Real per-product reviews, no fabricated ratings.
