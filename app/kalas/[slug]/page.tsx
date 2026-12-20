@@ -174,6 +174,12 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
               <li>3. Skriv ut &amp; fira</li>
             </ol>
 
+            {/* Teaser only: the print service is not built yet, so no link and no promise of a date. */}
+            <p style={{ margin: '-0.5rem 0 1.25rem' }}>
+              Ingen skrivare? <strong>Tryck med oss</strong>{' '}
+              <span style={{ display: 'inline-block', padding: '0.1rem 0.6rem', border: '2px solid var(--color--indigo)', borderRadius: '999px', color: 'var(--color--indigo)', fontSize: '0.85rem', fontWeight: 700, whiteSpace: 'nowrap' }}>Kommer snart</span>
+            </p>
+
             <div className="text">{description}</div>
             {themePage?.guide && <GuideLink slug={themePage.guide} theme={themePage.heading} />}
             {/* Below the description, not in the tag row above the h1: extra tags wrapped onto
