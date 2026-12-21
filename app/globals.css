@@ -161,3 +161,9 @@ html, body {
 .btn-secondary:hover {
   background-color: rgba(89, 16, 182, 0.08);
 }
+
+/* Bigger touch area for short inline text links on phones. Vertical padding on an inline
+   box grows the tap area but not the line height, so the text does not move. */
+@media (pointer: coarse) {
+  .tap-pad { padding-block: 12px; }
+}

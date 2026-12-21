@@ -121,6 +121,7 @@ export default function FeedbackPage() {
                 </label>
                 <input
                   type="email"
+                  autoComplete="email"
                   required
                   value={form.email}
                   onChange={e => setForm(f => ({ ...f, email: e.target.value }))}
@@ -156,7 +157,7 @@ export default function FeedbackPage() {
                   type="checkbox"
                   checked={form.wantRefund}
                   onChange={e => setForm(f => ({ ...f, wantRefund: e.target.checked }))}
-                  style={{ marginTop: '0.2rem', accentColor: PURPLE }}
+                  style={{ marginTop: '0.2rem', accentColor: PURPLE, width: 22, height: 22, flexShrink: 0 }}
                 />
                 <div>
                   <p style={{ fontWeight: 700, color: '#4e4e4e', fontSize: '1rem', margin: 0 }}>Jag vill ha återbetalning</p>

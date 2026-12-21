@@ -93,9 +93,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             color: '#4e4e4e',
             flexWrap: 'wrap',
           }}>
-            <a href="/" style={{ color: '#4e4e4e', textDecoration: 'none' }}>Hem</a>
+            <a href="/" className="tap-pad" style={{ color: '#4e4e4e', textDecoration: 'none' }}>Hem</a>
             <span>/</span>
-            <a href="/kalasbloggen" style={{ color: '#4e4e4e', textDecoration: 'none' }}>Kalasbloggen</a>
+            <a href="/kalasbloggen" className="tap-pad" style={{ color: '#4e4e4e', textDecoration: 'none' }}>Kalasbloggen</a>
             <span>/</span>
             <span style={{ color: '#4e4e4e', fontWeight: 700 }}>{post.title}</span>
           </nav>

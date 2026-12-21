@@ -114,7 +114,7 @@ export default async function Home() {
           <div className="hero-smallprint is--text">*Enligt Leo &amp; Wilma</div>
         </div>
         <div className="hero-sub is--hero">
-          Gör barnkalaset oförglömligt med hjälp av våra <a href="/kalas">kalasteman</a>! Massor av idéer för kalaslekar, mall för inbjudning, recept, checklistor, musik med mera!
+          Gör barnkalaset oförglömligt med hjälp av våra <a href="/kalas" className="tap-pad">kalasteman</a>! Massor av idéer för kalaslekar, mall för inbjudning, recept, checklistor, musik med mera!
         </div>
         <div className="hero-bottom">
           <div className="hero-buttons-wrapper">
