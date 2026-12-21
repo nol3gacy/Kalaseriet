@@ -56,7 +56,7 @@ export default function Footer() {
             <NewsletterForm />
             <div className="newsletter-disclaimer">
               Få tips &amp; erbjudanden direkt till din E-mail! När du signar upp på nyhetsbrevet godkänner du{' '}
-              <a href="/villkor">villkoren</a>, vi lovar att inte skicka tråkigheter, för vem gillar egentligen överraskningar ;-)
+              <a href="/villkor" className="tap-pad">villkoren</a>, vi lovar att inte skicka tråkigheter, för vem gillar egentligen överraskningar ;-)
             </div>
           </div>
         </div>
@@ -151,6 +151,7 @@ function NewsletterForm() {
             name="email"
             placeholder="Din e-mail"
             type="email"
+            autoComplete="email"
             required
             value={email}
             onChange={e => setEmail(e.target.value)}

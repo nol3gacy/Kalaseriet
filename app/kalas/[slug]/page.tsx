@@ -203,7 +203,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                 {otherAges.map((p, i) => (
                   <span key={p.slug.current}>
                     {i > 0 && (i === otherAges.length - 1 ? ' och ' : ', ')}
-                    <a href={`/kalas/${p.slug.current}`} style={{ color: '#5910b6', fontWeight: 700, textDecoration: 'underline', textUnderlineOffset: '3px' }}>
+                    <a href={`/kalas/${p.slug.current}`} className="tap-pad" style={{ color: '#5910b6', fontWeight: 700, textDecoration: 'underline', textUnderlineOffset: '3px' }}>
                       {p.ageGroup === '7-8' ? '7 & 8-åringar' : `${p.ageGroup}-åringar`}
                     </a>
                   </span>

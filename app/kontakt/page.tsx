@@ -86,6 +86,7 @@ export default function KontaktPage() {
                   required
                   value={form.name}
                   onChange={e => setForm(f => ({ ...f, name: e.target.value }))}
+                  autoComplete="name"
                   placeholder="Anna Andersson"
                   style={inputStyle}
                 />
@@ -97,14 +98,14 @@ export default function KontaktPage() {
                 </label>
                 <div style={{ display: 'flex', gap: '1.5rem' }}>
                   {['ja', 'nej'].map(v => (
-                    <label key={v} style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', cursor: 'pointer', fontSize: '1.05rem', color: '#4e4e4e', textTransform: 'capitalize' }}>
+                    <label key={v} style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', minHeight: 44, cursor: 'pointer', fontSize: '1.05rem', color: '#4e4e4e', textTransform: 'capitalize' }}>
                       <input
                         type="radio"
                         name="hasPurchased"
                         value={v}
                         checked={form.hasPurchased === v}
                         onChange={() => setForm(f => ({ ...f, hasPurchased: v }))}
-                        style={{ accentColor: PURPLE }}
+                        style={{ accentColor: PURPLE, width: 22, height: 22 }}
                       />
                       {v}
                     </label>
@@ -116,6 +117,7 @@ export default function KontaktPage() {
                 <label style={{ display: 'block', fontWeight: 700, color: INDIGO, fontSize: '1.1rem', marginBottom: '0.5rem' }}>E-post *</label>
                 <input
                   type="email"
+                  autoComplete="email"
                   required
                   value={form.email}
                   onChange={e => setForm(f => ({ ...f, email: e.target.value }))}
@@ -142,7 +144,7 @@ export default function KontaktPage() {
                   required
                   checked={form.consent}
                   onChange={e => setForm(f => ({ ...f, consent: e.target.checked }))}
-                  style={{ marginTop: '0.2rem', accentColor: PURPLE }}
+                  style={{ marginTop: '0.2rem', accentColor: PURPLE, width: 22, height: 22, flexShrink: 0 }}
                 />
                 <span style={{ fontSize: '0.95rem', color: '#7c7c7c', fontFamily: 'caraque-melted, caraque-fallback, sans-serif' }}>
                   Jag godkänner att Kalaseriet lagrar mina uppgifter för att kunna svara på mitt meddelande.{' '}
