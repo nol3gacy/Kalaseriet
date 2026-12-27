@@ -29,6 +29,36 @@ export function isoDate(date: string): string {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'text-till-kalasinbjudan',
+    title: 'Text till kalasinbjudan: 15 färdiga formuleringar',
+    summary: 'Vad ska stå i inbjudan till barnkalaset? Här är en checklista och 15 texter att kopiera, för alla åldrar och teman.',
+    body: `<h2>Inbjudan är det första gästerna ser av kalaset. Den ska vara rolig att få, men framför allt tydlig, så att föräldrarna vet när, var och hur de svarar. Här är vad som måste stå med, följt av femton texter du kan kopiera rakt av.</h2>
+<h3>Det här ska alltid stå med</h3><ul><li>Vem som fyller år och hur många år.</li><li>Datum och tid, både start och slut, så att föräldrarna vet när de ska hämta.</li><li>Adress, och portkod eller våning om det behövs.</li><li>Sista dag att svara (OSA) och hur: sms till ett nummer är enklast.</li><li>Om barnen ska ha något särskilt med sig: utklädnad, ytterkläder för lek ute eller badkläder.</li><li>En fråga om allergier, så att du kan planera maten i tid.</li></ul>
+<h3>Enkla texter för alla åldrar</h3>
+<p><strong>1.</strong> "Hurra! Elsa fyller 5 år och vill fira med dig! Välkommen på kalas lördag 14 mars kl. 14–16 på Storgatan 5. OSA senast 7 mars till Anna, 070-123 45 67. Berätta gärna om allergier."</p>
+<p><strong>2.</strong> "Nu blir Leo 4! Kom och fira med lekar, tårta och bus söndag 3 maj kl. 10–12. Adress: Björkvägen 12. Svara senast 26 april på 070-123 45 67."</p>
+<p><strong>3.</strong> "Du är bjuden på kalas! Maja fyller 7 och firar med kompisarna fredag 6 februari kl. 17–19. Vi bjuder på middag och tårta. OSA senast 30 januari."</p>
+<h3>Texter med tema</h3>
+<p><strong>4. Piratkalas:</strong> "Ohoj, sjörövare! Kapten Theo fyller 5 och kallar hela besättningen till skattjakt. Kom utklädd som pirat lördag 18 april kl. 13–15. Svara kaptenen senast 11 april."</p>
+<p><strong>5. Dinosauriekalas:</strong> "ROOOAR! Ella fyller 4 och bjuder alla små dinosaurier till kalas i urtiden. Vi ses söndag 24 maj kl. 14–16."</p>
+<p><strong>6. Rymdkalas:</strong> "3 … 2 … 1 … LYFT! Astronaut Noah fyller 6 och behöver en besättning till sitt rymduppdrag lördag 7 mars kl. 15–17. Uppskjutning från Ekvägen 3."</p>
+<p><strong>7. Prinsesskalas:</strong> "Hennes kungliga höghet Alice fyller 4 och bjuder in till slottsbal. Klä dig gärna fint! Söndag 12 april kl. 14–16."</p>
+<p><strong>8. Superhjältekalas:</strong> "Hjältar sökes! Hugo fyller 5 och behöver hjälp att rädda världen. Kom med din superkraft lördag 9 maj kl. 11–13."</p>
+<p><strong>9. Detektivkalas:</strong> "Ett mysterium väntar … Agent Wilma fyller 6 och behöver skarpa detektiver lördag 21 mars kl. 14–16. Ta med ditt bästa förstoringsglas."</p>
+<p><strong>10. Discokalas:</strong> "Dags att dansa! Saga fyller 8 och bjuder till disco med glitter och musik fredag 13 mars kl. 18–20."</p>
+<p><strong>11. Vilda västern-kalas:</strong> "EFTERLYST: cowboys och cowgirls till Oscars 5-årskalas! Belöning: tårta. Sist sedd på Lindgatan 8 lördag 25 april kl. 14–16."</p>
+<h3>Bra formuleringar för det praktiska</h3>
+<p><strong>12. Om presenter:</strong> "Inga presenter behövs, det bästa är att du kommer!" eller "Vill du ge något önskar sig Elsa böcker."</p>
+<p><strong>13. Om hämtning:</strong> "Kalaset slutar kl. 16, välkommen att hämta vid dörren."</p>
+<p><strong>14. Om utelek:</strong> "Vi leker ute en stund, så ta med kläder efter vädret."</p>
+<p><strong>15. Om syskon:</strong> "Inbjudan gäller den som får kortet, så att det inte blir för många barn."</p>
+<h3>Tre tips</h3><ul><li>Skicka inbjudan två–tre veckor före kalaset, och tre veckor inför helger och lov.</li><li>Delar du ut inbjudningar i skolan eller förskolan: bjud alla i gruppen, eller dela ut dem utanför verksamheten.</li><li>Skriv ditt nummer två gånger, i texten och längst ner. Lappar tappas bort.</li></ul>
+<p>Alla våra <a href="/kalas">kalaspaket</a> har en färdig inbjudan att skriva ut och fylla i, i samma tema som lekarna och diplomen. Se till exempel <a href="/kalas/tema/piratkalas">piratkalas</a>, <a href="/kalas/tema/rymdkalas">rymdkalas</a> och <a href="/kalas/tema/detektivkalas">detektivkalas</a>.</p>`,
+    category: 'Tips',
+    date: '28 december 2026',
+    imageUrl: '/wf/images/covers/piratkalaset-for-5-aringar.jpg',
+  },
+  {
     slug: 'lekar-for-4-aringar',
     title: 'Lekar för 4-åringar: 12 kalaslekar utan förlorare',
     summary: 'Kalaslekar som fyraåringar klarar och tycker om: korta, tydliga och utan att någon åker ut.',
