@@ -29,6 +29,75 @@ export function isoDate(date: string): string {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'lekar-for-4-aringar',
+    title: 'Lekar för 4-åringar: 12 kalaslekar utan förlorare',
+    summary: 'Kalaslekar som fyraåringar klarar och tycker om: korta, tydliga och utan att någon åker ut.',
+    body: `<h2>Fyraåringar vill vara med hela tiden, inte sitta och titta på när de har åkt ut. De bästa lekarna för fyraårskalaset är korta, har en enda regel och slutar med att alla får något. Här är tolv som brukar fungera.</h2>
+<h3>1. Fiskdamm</h3><p>En filt över en soffa eller två stolar och ett "fiskespö" med en klädnypa i snöret. Någon bakom filten fäster en liten påse på kroken. Alla får fiska, och alla får napp.</p>
+<h3>2. Frysdans</h3><p>Dansa när musiken spelar och stå still som en staty när den tystnar. För fyraåringar behöver ingen åka ut: den som rör sig får bara göra en rolig min.</p>
+<h3>3. Skattjakt med bilder</h3><p>Fyraåringar kan inte läsa ledtrådar, men de förstår bilder. Rita eller fota platserna (kylskåpet, sängen, tvättkorgen) och låt barnen springa från bild till bild tills skatten dyker upp.</p>
+<h3>4. Hela havet stormar, utan stolar som tas bort</h3><p>Gå runt stolarna till musiken och sätt dig när den tystnar. Låt antalet stolar vara lika många som barnen, så blir det fart utan gråt.</p>
+<h3>5. Djurrörelser</h3><p>Ropa ett djur och alla rör sig som det: hoppa som en groda, smyg som en katt, trampa som en elefant. Barnen får gärna turas om att välja djur.</p>
+<h3>6. Ballong i luften</h3><p>Hjälps alla åt att hålla ballongen i luften? Räkna högt hur många slag ni klarar. Lätt, säkert och inget som går sönder.</p>
+<h3>7. Följa John</h3><p>En vuxen går först och hittar på rörelser genom rummet, sedan får födelsedagsbarnet leda. Fungerar fint som paus mellan två livligare lekar.</p>
+<h3>8. Kims lek med fem saker</h3><p>Lägg fem saker på en bricka, ta bort en under en handduk och låt barnen gissa vilken som försvann. Fem saker räcker för den här åldern.</p>
+<h3>9. Mjukisbowling</h3><p>Ställ upp tomma plastflaskor eller toarullar och rulla en mjuk boll. Alla får rulla, och alla kägglor ställs upp igen.</p>
+<h3>10. Ritstafett på stort papper</h3><p>Rulla ut ett långt papper på golvet och låt barnen rita tillsammans på temat. Bra när några behöver lugna ner sig.</p>
+<h3>11. Viska vidare med rörelser</h3><p>I stället för ord skickar ni en rörelse runt ringen: en klapp, ett hopp, en vinkning. Fyraåringar tycker det är roligt när det blir fel.</p>
+<h3>12. Diplom till alla</h3><p>Avsluta med att varje barn får ett diplom med sitt namn. <a href="/kalas/4-aringar">Kalaspaketen för 4-åringar</a> har tryckfärdiga diplom.</p>
+<h3>Tre tips för fyraårskalaset</h3><ul><li>Håll varje lek till fem–tio minuter och ha nästa redo.</li><li>Undvik små godisbitar och smådelar som kan sättas i halsen.</li><li>Räkna med en vuxen per fyra–fem barn och ett kalas på en och en halv till två timmar.</li></ul>
+<p>Populära teman för fyraåringar är <a href="/kalas/tema/piratkalas">piratkalas</a>, <a href="/kalas/tema/dinosauriekalas">dinosauriekalas</a>, <a href="/kalas/tema/safarikalas">safarikalas</a> och <a href="/kalas/tema/prinsesskalas">prinsesskalas</a>.</p> <p>Vill du slippa planera själv? Våra <a href="/kalas/4-aringar">kalaspaket för 4-åringar</a> innehåller 20 färdiga lekar med instruktioner, 20 recept, inbjudan, diplom och länk till en spellista.</p>`,
+    category: 'Tips',
+    date: '27 december 2026',
+    imageUrl: '/wf/images/covers/piratkalaset-for-4-aringar.jpg',
+  },
+  {
+    slug: 'lekar-for-5-aringar',
+    title: 'Lekar för 5-åringar: 12 kalaslekar med lagom utmaning',
+    summary: 'Femåringar klarar enkla regler, lag och små uppdrag. Här är tolv kalaslekar som passar åldern.',
+    body: `<h2>Femåringar orkar mer än fyraåringar och vill gärna klara ett uppdrag, men de tycker fortfarande inte om att förlora. Välj lekar med enkla regler, där alla gör något hela tiden. Här är tolv favoriter.</h2>
+<h3>1. Skattjakt med ritade ledtrådar</h3><p>Fem–sex ledtrådar med enkla bilder och ett ord eller två. Femåringar tycker om att hjälpas åt att lösa dem, och skatten kan vara något som alla delar på.</p>
+<h3>2. Frysdans med figurer</h3><p>När musiken stannar ropar du en figur: "pirat!", "dinosaurie!", "robot!". Alla fryser i den ställningen.</p>
+<h3>3. Hinderbana</h3><p>Kuddar att hoppa mellan, ett bord att krypa under och ett rep att balansera på. Låt barnen gå banan en i taget och heja på varandra.</p>
+<h3>4. Ägglopp med potatis</h3><p>En potatis på en sked från ena sidan rummet till den andra. Kokta ägg fungerar också, och tappar man börjar man bara om där man är.</p>
+<h3>5. Kom alla mina kycklingar</h3><p>Den klassiska tafattleken, bäst ute i trädgården. Den som blir tagen hjälper vargen, så ingen behöver stå bredvid.</p>
+<h3>6. Charader med djur</h3><p>Låt barnen dra en lapp med en bild på ett djur och visa det utan ljud. De andra gissar. Det blir mycket skratt.</p>
+<h3>7. Pinjata</h3><p>Fyll den med små saker, inte bara godis. Låt de yngsta slå först, och håll de andra på ordentligt avstånd.</p>
+<h3>8. Sanning om födelsedagsbarnet</h3><p>Ställ enkla frågor ("Är födelsedagsbarnets favoritfärg blå?"), och den som tror ja står upp. Gör födelsedagsbarnet till kalasets stjärna.</p>
+<h3>9. Ballongtävling i lag</h3><p>Två lag, en ballong var. Lagen ska ta ballongen fram och tillbaka mellan knäna. Båda lagen får applåder.</p>
+<h3>10. Rörelsetärning</h3><p>Gör en stor tärning av en kartong med en rörelse på varje sida: hoppa, snurra, klappa, åla som en orm. Barnen turas om att kasta.</p>
+<h3>11. Kims lek med åtta saker</h3><p>Samma lek som för de yngre, men med fler saker. Femåringar blir förvånansvärt duktiga.</p>
+<h3>12. Diplomutdelning</h3><p>Avsluta med diplom till alla, gärna med ett eget pris för varje barn ("modigaste piraten", "snabbaste roboten"). <a href="/kalas/5-aringar">Kalaspaketen för 5-åringar</a> har diplom klara att skriva ut.</p>
+<h3>Tre tips för femårskalaset</h3><ul><li>Varva fartfyllda lekar med en lugn, till exempel ritning eller saga.</li><li>Låt lagen vara blandade och byt ofta, så blir ingen ensam förlorare.</li><li>Två timmar räcker gott, med tårta ungefär halvvägs.</li></ul>
+<p>Populära teman för femåringar är <a href="/kalas/tema/superhjaltekalas">superhjältekalas</a>, <a href="/kalas/tema/rymdkalas">rymdkalas</a>, <a href="/kalas/tema/robotkalas">robotkalas</a> och <a href="/kalas/tema/vilda-vastern-kalas">vilda västern-kalas</a>.</p> <p>Vill du ha allt klart? Våra <a href="/kalas/5-aringar">kalaspaket för 5-åringar</a> innehåller 20 färdiga lekar med instruktioner, 20 recept, inbjudan, diplom och länk till en spellista.</p>`,
+    category: 'Tips',
+    date: '27 december 2026',
+    imageUrl: '/wf/images/covers/superhjaltekalaset-for-5-aringar.jpg',
+  },
+  {
+    slug: 'lekar-for-7-8-aringar',
+    title: 'Lekar för 7- och 8-åringar: 12 lekar med tävling',
+    summary: 'Sju- och åttaåringar vill tävla, lösa gåtor och vara lite läskiga. Här är tolv kalaslekar för åldern.',
+    body: `<h2>Sju- och åttaåringar vill ha riktiga regler, lag och en chans att vinna. De klarar att läsa ledtrådar, lösa gåtor och vänta på sin tur. Här är tolv kalaslekar som brukar hålla igång hela gänget.</h2>
+<h3>1. Skattjakt med gåtor</h3><p>Skriv ledtrådarna som gåtor eller chiffer, där svaret pekar ut nästa gömställe. Dela gärna upp barnen i två lag med olika vägar till samma skatt.</p>
+<h3>2. Blinkleken</h3><p>En hemlig "blinkare" får de andra att somna genom att blinka åt dem. Den som gissar rätt vinner rundan. Fungerar bra vid bordet.</p>
+<h3>3. Femkamp</h3><p>Fem korta grenar: ballongblåsning, tändstickstorn, sockbollskast, balansgång och en frågesport. Poäng till lagen, och en pokal eller medaljer till alla på slutet.</p>
+<h3>4. Ritgissning</h3><p>En ritar, laget gissar, innan sanduret är slut. Skriv ord som passar temat: "tältvagn", "robot", "spöke".</p>
+<h3>5. Musikquiz</h3><p>Spela början på låtar barnen känner, och lagen skriver ner vilken det är. Låt födelsedagsbarnet välja några av låtarna.</p>
+<h3>6. Gömma i mörkret</h3><p>Släck ner och leta med ficklampa. Bestäm tydligt vilka rum som gäller, och låt den som hittas hjälpa till att leta.</p>
+<h3>7. Pappersflygplanstävling</h3><p>Alla viker ett flygplan och ni tävlar i längst flygtur och snyggast plan. Lägg en tejpbit som startlinje.</p>
+<h3>8. Vem är jag?</h3><p>En lapp med en kändis eller figur i pannan, och barnet får ställa ja- eller nej-frågor tills det gissar rätt.</p>
+<h3>9. Experimentstationer</h3><p>Bikarbonat och ättika i en flaska med en ballong över, eller mentos i läsk utomhus. Barnen går runt i små grupper.</p>
+<h3>10. Stafett med uppdrag</h3><p>Varje lagmedlem springer till en lapp, gör uppdraget (tio hopp, säga alfabetet baklänges till F) och springer tillbaka.</p>
+<h3>11. Bygg det högsta tornet</h3><p>Spagetti och marshmallows eller pappersmuggar. Lagen får tio minuter, och tornet måste stå själv i tio sekunder.</p>
+<h3>12. Prisutdelning</h3><p>Avsluta med diplom och ett pris per barn, till exempel "bästa lagkamrat" eller "klurigaste lösningen". <a href="/kalas/7-8-aringar">Kalaspaketen för 7–8-åringar</a> har diplom klara att skriva ut.</p>
+<h3>Tre tips för kalaset med 7–8-åringar</h3><ul><li>Lag gör tävlingarna roligare och mildrar förlusterna, byt lag mellan lekarna.</li><li>Ha en lek i reserv om något går snabbare än du tror.</li><li>Två och en halv timme brukar fungera, gärna med en film eller lugn lek mot slutet.</li></ul>
+<p>Populära teman för sju- och åttaåringar är <a href="/kalas/tema/vetenskapskalas">vetenskapskalas</a>, <a href="/kalas/tema/discokalas">discokalas</a>, <a href="/kalas/tema/filmkvallskalas">filmkvällskalas</a> och <a href="/kalas/tema/sportkalas">sportkalas</a>.</p> <p>Vill du ha allt klart? Våra <a href="/kalas/7-8-aringar">kalaspaket för 7–8-åringar</a> innehåller 20 färdiga lekar med instruktioner, 20 recept, inbjudan, diplom och länk till en spellista.</p>`,
+    category: 'Tips',
+    date: '27 december 2026',
+    imageUrl: '/wf/images/covers/vetenskapskalaset-for-7-8-aringar.jpg',
+  },
+  {
     slug: 'tema-vilda-vastern-kalas',
     title: 'Vilda västern-kalas: Guide till ranchen, lekar och meny',
     summary: 'Så gör du ett vilda västern-kalas för 5-åringar, med saloon, cowboylekar och mat kring lägerelden.',
