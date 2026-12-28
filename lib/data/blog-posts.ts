@@ -29,6 +29,22 @@ export function isoDate(date: string): string {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'hur-lange-ska-ett-barnkalas-vara',
+    title: 'Hur länge ska ett barnkalas vara? Tider per ålder',
+    summary: 'Hur långt ska kalaset vara för 4-, 5-, 6- och 8-åringar? Här är lagom längd per ålder, med ett körschema för varje.',
+    body: `<h2>Ett barnkalas som är för långt slutar ofta i trötthet och gråt, och ett som är för kort hinner aldrig komma igång. Lagom längd beror mest på barnens ålder. Här är vad som brukar fungera, med ett enkelt körschema för varje ålder.</h2>
+<h3>Lagom längd per ålder</h3><ul><li><strong>3–4 år:</strong> en och en halv timme. Små barn orkar inte mer, och många behöver hem till vila.</li><li><strong>5–6 år:</strong> två timmar. Tillräckligt för lekar, tårta och en skattjakt utan att det tar slut på krafterna.</li><li><strong>7–8 år:</strong> två till två och en halv timme. Äldre barn orkar längre tävlingar och kan gärna avsluta med en film eller lugn lek.</li><li><strong>9 år och uppåt:</strong> upp till tre timmar, eller ett övernattningskalas för den som vill.</li></ul>
+<h3>Körschema: 1,5 timme för 4-åringar</h3><ul><li>0:00 Gästerna kommer, fri lek eller pyssel vid bordet.</li><li>0:15 Två korta lekar, till exempel frysdans och fiskdamm.</li><li>0:40 Tårta och saft.</li><li>1:00 Paket och en lugn lek.</li><li>1:20 Diplom och godispåse, sedan hämtning.</li></ul>
+<h3>Körschema: 2 timmar för 5–6-åringar</h3><ul><li>0:00 Gästerna kommer och klär ut sig.</li><li>0:15 Tre lekar med fart.</li><li>0:50 Mat och tårta.</li><li>1:15 Skattjakt eller hinderbana.</li><li>1:45 Paket, diplom och avslutning.</li></ul>
+<h3>Körschema: 2,5 timme för 7–8-åringar</h3><ul><li>0:00 Gästerna kommer, en enkel uppvärmningslek.</li><li>0:15 Lagtävlingar eller femkamp.</li><li>1:00 Middag och tårta.</li><li>1:30 Skattjakt med gåtor.</li><li>2:00 Lugnt slut med film, quiz eller prisutdelning.</li></ul>
+<h3>Vilken tid på dagen?</h3><p>För de yngsta fungerar förmiddag eller tidig eftermiddag bäst, efter frukost eller efter vilan. Från sju–åtta år går det fint med kalas efter skolan eller tidig kväll, gärna med middag i stället för bara tårta.</p>
+<h3>Tre tips</h3><ul><li>Skriv sluttiden på inbjudan, så att föräldrarna vet när de ska hämta.</li><li>Planera en lek mer än du tror att du hinner, och stryk den om tiden tar slut.</li><li>Lägg tårtan i mitten av kalaset. Sockret ger ny energi till lekarna efteråt.</li></ul>
+<p>Vill du ha schemat klart? Alla våra <a href="/kalas">kalaspaket</a> innehåller en checklista och ett körschema, plus 20 lekar anpassade efter åldern: <a href="/kalas/4-aringar">4 år</a>, <a href="/kalas/5-aringar">5 år</a>, <a href="/kalas/6-aringar">6 år</a> och <a href="/kalas/7-8-aringar">7–8 år</a>. <a href="/sa-funkar-det">Så funkar det</a>.</p>`,
+    category: 'Tips',
+    date: '29 december 2026',
+    imageUrl: '/wf/images/covers/rymdkalaset-for-5-aringar.jpg',
+  },
+  {
     slug: 'text-till-kalasinbjudan',
     title: 'Text till kalasinbjudan: 15 färdiga formuleringar',
     summary: 'Vad ska stå i inbjudan till barnkalaset? Här är en checklista och 15 texter att kopiera, för alla åldrar och teman.',

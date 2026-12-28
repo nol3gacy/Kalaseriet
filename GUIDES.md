@@ -5,7 +5,7 @@ Each work pass: if today's row is not `done`, write that guide in lib/data/blog-
 | Date | Status | Title | Search | Main link |
 |---|---|---|---|---|
 | 2026-12-28 | done | Text till kalasinbjudan: färdiga formuleringar att kopiera | kalasinbjudan text | /kalas |
-| 2026-12-29 | todo | Hur länge ska ett barnkalas vara? Tider per ålder | hur länge barnkalas | /sa-funkar-det |
+| 2026-12-29 | done | Hur länge ska ett barnkalas vara? Tider per ålder | hur länge barnkalas | /sa-funkar-det |
 | 2026-12-30 | todo | Lekar inomhus för barnkalas: 15 lekar för små ytor | lekar inomhus barnkalas | /kalas |
 | 2026-12-31 | todo | Körschema för barnkalaset, timme för timme | körschema barnkalas | /kalas |
 | 2027-01-01 | todo | Hur många barn ska man bjuda på kalaset? | hur många barn bjuda kalas | /kalas |
