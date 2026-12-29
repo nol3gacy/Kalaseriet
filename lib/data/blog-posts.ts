@@ -29,6 +29,35 @@ export function isoDate(date: string): string {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'lekar-inomhus-barnkalas',
+    title: 'Lekar inomhus för barnkalas: 15 lekar för små ytor',
+    summary: 'Kalas i lägenheten? Här är 15 inomhuslekar som fungerar i ett vardagsrum, utan att något går sönder eller grannarna klagar.',
+    body: `<h2>De flesta barnkalas i Sverige hålls inomhus, och ofta i en vanlig lägenhet. Det går utmärkt, så länge lekarna är byggda för en liten yta. Här är femton som fungerar i ett vardagsrum, sorterade efter hur mycket plats och ljud de tar.</h2>
+<h3>Lekar vid bordet eller på golvet</h3>
+<h3>1. Kims lek</h3><p>Saker på en bricka, en handduk över och en sak som försvinner. Tar ingen plats alls och fungerar från fyra år.</p>
+<h3>2. Viska vidare</h3><p>Alla sitter i ring och viskar ett ord vidare. Det blir alltid fel, och det är det roliga.</p>
+<h3>3. Ritgissning</h3><p>En ritar på ett stort papper, de andra gissar. Låt de yngsta rita djur och de äldre rita saker från temat.</p>
+<h3>4. Blinkleken</h3><p>En hemlig blinkare får de andra att somna genom att blinka åt dem. Passar sju–åttaåringar runt bordet efter tårtan.</p>
+<h3>5. Memory med lock</h3><p>Samla lock från burkar, lägg par av klistermärken under och låt barnen leta. Inget springande.</p>
+<h3>Lekar som rör sig lite</h3>
+<h3>6. Frysdans</h3><p>Dansa när musiken spelar, frys när den tystnar. Behöver bara en matta.</p>
+<h3>7. Följa John</h3><p>En leder och hittar på rörelser på stället: hoppa, snurra, smyga. Fungerar i hallen om det behövs.</p>
+<h3>8. Kom alla mina kycklingar, inomhus</h3><p>Byt springandet mot att hoppa jämfota eller gå baklänges, så blir tempot lagom för ett vardagsrum.</p>
+<h3>9. Ballongen får inte landa</h3><p>Alla hjälps åt att hålla en ballong i luften. Räkna slagen högt. Ofarligt för både barn och lampor.</p>
+<h3>10. Mjukisbowling</h3><p>Plastflaskor eller toarullar som kägglor och en mjuk boll. Ställ upp i hallen eller längs soffan.</p>
+<h3>Lekar som använder hela lägenheten</h3>
+<h3>11. Skattjakt mellan rummen</h3><p>Ledtrådar gömda i kylen, under kudden och i tvättkorgen. Stäng dörren till rum som inte ska vara med.</p>
+<h3>12. Gömma nallen</h3><p>En vuxen gömmer en nalle, barnen letar och den vuxna säger "varmt" eller "kallt". Lugnare än kurragömma.</p>
+<h3>13. Hinderbana av kuddar</h3><p>Kuddar att hoppa mellan, ett bord att krypa under och en filt att åla genom. Låt barnen gå en i taget.</p>
+<h3>14. Fiskdamm bakom soffan</h3><p>En vuxen bakom soffan fäster små påsar på "kroken". Alla får fiska, alla får napp.</p>
+<h3>15. Mörkerlek med ficklampa</h3><p>Släck ner och leta efter gömda stjärnor eller bokstäver med ficklampa. Gör det mot slutet, när energin behöver gå ner.</p>
+<h3>Tre tips för kalas i lägenhet</h3><ul><li>Plocka undan det som kan gå sönder och ställ glasbordet i ett annat rum.</li><li>Säg till grannarna i förväg, eller lägg en lapp i trapphuset. Det gör det lättare för alla.</li><li>Varva lekar som rör sig med lekar vid bordet, så att ljudnivån går upp och ner.</li></ul>
+<p>Alla våra <a href="/kalas">kalaspaket</a> innehåller 20 lekar med instruktioner, och de flesta fungerar inomhus. Se till exempel <a href="/kalas/tema/detektivkalas">detektivkalas</a>, <a href="/kalas/tema/filmkvallskalas">filmkvällskalas</a> och <a href="/kalas/tema/pysselkalas">pysselkalas</a>, som passar särskilt bra inne.</p>`,
+    category: 'Tips',
+    date: '30 december 2026',
+    imageUrl: '/wf/images/covers/detektivkalaset-for-6-aringar.jpg',
+  },
+  {
     slug: 'hur-lange-ska-ett-barnkalas-vara',
     title: 'Hur länge ska ett barnkalas vara? Tider per ålder',
     summary: 'Hur långt ska kalaset vara för 4-, 5-, 6- och 8-åringar? Här är lagom längd per ålder, med ett körschema för varje.',
