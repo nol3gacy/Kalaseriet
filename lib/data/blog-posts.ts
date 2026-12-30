@@ -29,6 +29,30 @@ export function isoDate(date: string): string {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'korschema-barnkalas',
+    title: 'Körschema för barnkalaset, timme för timme',
+    summary: 'Ett körschema från tre veckor före till sista gästen, med vem som gör vad under kalasdagen. Kopiera och fyll i ditt eget.',
+    body: `<h2>Ett körschema gör att du slipper hålla allt i huvudet. När kalaset väl börjar vet du vad som kommer härnäst, och den andra vuxna vet vad den ska göra. Här är ett schema i två delar: förberedelserna veckorna före och själva dagen, timme för timme.</h2>
+<h3>Tre veckor före</h3><ul><li>Bestäm datum, tid och tema tillsammans med barnet.</li><li>Gör gästlistan och skicka inbjudan. Se våra <a href="/kalasbloggen/text-till-kalasinbjudan">färdiga texter till kalasinbjudan</a>.</li><li>Fråga om allergier i inbjudan.</li></ul>
+<h3>En vecka före</h3><ul><li>Räkna in svaren och påminn dem som inte svarat.</li><li>Välj lekar, och skriv dem i den ordning de ska göras.</li><li>Handla det som håller: dekorationer, priser, godispåsar, saft.</li><li>Skriv ut diplom, lekinstruktioner och de inbjudningar som ska delas ut på papper.</li></ul>
+<h3>Dagen före</h3><ul><li>Baka tårtan eller muffinsen och förbered maten som tål att stå.</li><li>Gör skattjakten färdig och göm ledtrådarna.</li><li>Plocka undan det som kan gå sönder.</li><li>Gör en spellista och kontrollera högtalaren.</li></ul>
+<h3>Kalasdagen, timme för timme (två timmar)</h3>
+<p><strong>−1:00 Förberedelser.</strong> Duka, blåsa ballonger, ställa fram pyssel till dem som kommer först. Ladda telefonen för bilder.</p>
+<p><strong>0:00 Gästerna kommer.</strong> En vuxen tar emot vid dörren och tar hand om ytterkläder och presenter. Den andra sitter med barnen vid pysslet eller en enkel lek.</p>
+<p><strong>0:15 Första leken.</strong> Börja med något alla kan och som får igång gruppen, till exempel frysdans eller djurrörelser.</p>
+<p><strong>0:30 Två–tre lekar till.</strong> Varva en lek med fart och en lugnare. Ha nästa lek redo innan den förra är slut.</p>
+<p><strong>0:50 Mat och tårta.</strong> Sången, ljusen och bilden. En vuxen skär och delar ut, den andra fyller på saft.</p>
+<p><strong>1:15 Kalasets höjdpunkt.</strong> Skattjakten, pinjatan eller hinderbanan. Det är det barnen kommer att prata om efteråt.</p>
+<p><strong>1:40 Paket.</strong> Låt födelsedagsbarnet öppna paketen när alla sitter samlade, eller spara dem till efter kalaset om gruppen är stor.</p>
+<p><strong>1:50 Avslutning.</strong> Diplom till alla, godispåse i handen och tack vid dörren.</p>
+<h3>Vem gör vad?</h3><ul><li><strong>Vuxen 1, lekledaren:</strong> leder lekarna och håller tiden.</li><li><strong>Vuxen 2, värden:</strong> tar emot gäster, sköter mat och dryck och hjälper den som blir ledsen.</li><li><strong>Födelsedagsbarnet:</strong> får välja en lek och dela ut diplomen.</li></ul>
+<h3>Tre tips</h3><ul><li>Skriv ut schemat och sätt det på kylskåpet, så att alla vuxna ser det.</li><li>Ha en reservlek för när något går fortare än planerat.</li><li>Det gör ingenting om schemat spricker. Barnen märker inte att något hoppades över.</li></ul>
+<p>Hur långt ska kalaset vara för olika åldrar? Läs <a href="/kalasbloggen/hur-lange-ska-ett-barnkalas-vara">hur länge ett barnkalas ska vara</a>. Vill du slippa göra schemat själv? Alla våra <a href="/kalas">kalaspaket</a> har en färdig checklista och ett körschema, plus 20 lekar, recept, inbjudan och diplom.</p>`,
+    category: 'Tips',
+    date: '31 december 2026',
+    imageUrl: '/wf/images/covers/cirkuskalaset-for-6-aringar.jpg',
+  },
+  {
     slug: 'lekar-inomhus-barnkalas',
     title: 'Lekar inomhus för barnkalas: 15 lekar för små ytor',
     summary: 'Kalas i lägenheten? Här är 15 inomhuslekar som fungerar i ett vardagsrum, utan att något går sönder eller grannarna klagar.',
