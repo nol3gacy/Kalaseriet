@@ -8,7 +8,7 @@ Each work pass: if today's row is not `done`, write that guide in lib/data/blog-
 | 2026-12-29 | done | Hur länge ska ett barnkalas vara? Tider per ålder | hur länge barnkalas | /sa-funkar-det |
 | 2026-12-30 | done | Lekar inomhus för barnkalas: 15 lekar för små ytor | lekar inomhus barnkalas | /kalas |
 | 2026-12-31 | done | Körschema för barnkalaset, timme för timme | körschema barnkalas | /kalas |
-| 2027-01-01 | todo | Hur många barn ska man bjuda på kalaset? | hur många barn bjuda kalas | /kalas |
+| 2027-01-01 | done | Hur många barn ska man bjuda på kalaset? | hur många barn bjuda kalas | /kalas |
 | 2027-01-02 | todo | Bjuda hela klassen eller inte? Så gör du rättvist | bjuda hela klassen kalas | /kalas |
 | 2027-01-03 | todo | Vinterkalas för barn: lekar ute och inne | vinterkalas barn | /kalas |
 | 2027-01-04 | todo | Kalastårta: 5 enkla tårtor som barn älskar | kalastårta enkel | /kalasbloggen/barnkalas-mat-recept |

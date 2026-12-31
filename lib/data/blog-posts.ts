@@ -29,6 +29,23 @@ export function isoDate(date: string): string {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'hur-manga-barn-bjuda-kalas',
+    title: 'Hur många barn ska man bjuda på kalaset?',
+    summary: 'Tumregler för hur många gäster som passar barnets ålder, hemmets storlek och antalet vuxna, och hur du räknar med att några inte kommer.',
+    body: `<h2>Fler gäster blir inte alltid roligare. För många barn i ett litet vardagsrum blir stökigt, och födelsedagsbarnet kan bli trött och ledset på sitt eget kalas. Här är tumreglerna som hjälper dig att hitta ett lagom antal.</h2>
+<h3>Tumregeln: åldern plus en</h3><p>En gammal och användbar regel är att bjuda lika många barn som födelsedagsbarnet fyller, plus ett. En fyraåring bjuder fem, en sexåring sju. Det ger en grupp som är lätt att leda och där alla hinner leka med födelsedagsbarnet. Regeln är en utgångspunkt, inte ett tak.</p>
+<h3>Lagom antal per ålder</h3><ul><li><strong>3–4 år:</strong> 4–6 barn. Många har en förälder med sig, så räkna med fler vuxna i rummet.</li><li><strong>5–6 år:</strong> 6–10 barn. Lagom för lagtävlingar och en skattjakt i två lag.</li><li><strong>7–8 år:</strong> 8–12 barn, eller hela klassen om lokalen räcker.</li></ul>
+<h3>Räkna med vuxna</h3><p>En vuxen per fyra till fem barn är lagom för de yngsta, och en per sex–åtta barn från sju år. Med tolv femåringar behöver du alltså två–tre vuxna, inklusive dig själv.</p>
+<h3>Räkna med ytan</h3><p>Ett vanligt vardagsrum rymmer ungefär åtta–tio barn som leker. Blir listan längre: hyr en lokal, flytta ut i trädgården eller välj lekar som går att göra vid bordet. Se våra <a href="/kalasbloggen/lekar-inomhus-barnkalas">inomhuslekar för små ytor</a>.</p>
+<h3>Räkna med budgeten</h3><p>Mat, godispåsar och pris kostar per barn. Bestäm en summa per gäst, så blir det lätt att se hur många du har råd med. Läs mer om <a href="/kalasbloggen/budget-barnkalas-tips">kalas på budget</a>.</p>
+<h3>Hela klassen eller inte?</h3><p>Många förskolor och skolor har en regel om att alla i gruppen ska bjudas om inbjudningarna delas ut där. Vill du bjuda färre, skicka inbjudan hem till föräldrarna i stället. Ett alternativ är att bjuda alla flickor eller alla pojkar, men det blir ofta någon som känner sig utanför.</p>
+<h3>Tre tips</h3><ul><li>Räkna med att en eller två lämnar återbud, särskilt under förkylningssäsongen.</li><li>Låt födelsedagsbarnet vara med och välja vilka som ska bjudas.</li><li>Skriv sista svarsdag i inbjudan, så vet du antalet en vecka i förväg. Här finns <a href="/kalasbloggen/text-till-kalasinbjudan">färdiga texter till kalasinbjudan</a>.</li></ul>
+<p>I våra <a href="/kalas">kalaspaket</a> skriver du ut inbjudan och diplomen i så många exemplar som du behöver, oavsett hur många som kommer. Paketen har också 20 lekar, recept och ett körschema.</p>`,
+    category: 'Tips',
+    date: '1 januari 2027',
+    imageUrl: '/wf/images/covers/safarikalaset-for-4-aringar.jpg',
+  },
+  {
     slug: 'korschema-barnkalas',
     title: 'Körschema för barnkalaset, timme för timme',
     summary: 'Ett körschema från tre veckor före till sista gästen, med vem som gör vad under kalasdagen. Kopiera och fyll i ditt eget.',
