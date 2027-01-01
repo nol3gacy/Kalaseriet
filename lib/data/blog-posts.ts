@@ -29,6 +29,26 @@ export function isoDate(date: string): string {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'bjuda-hela-klassen-kalas',
+    title: 'Bjuda hela klassen eller inte? Så gör du rättvist',
+    summary: 'För- och nackdelar med att bjuda hela klassen, vad förskolan och skolan brukar säga, och fyra rättvisa sätt att bjuda färre utan att någon känner sig utanför.',
+    body: `<h2>Att bjuda hela klassen känns rättvist men kan bli stort och dyrt. Att bjuda några få är enklare men kan göra att någon blir ledsen. Här går vi igenom båda vägarna och hur du gör för att det ska kännas rättvist för alla barn.</h2>
+<h3>Vad säger förskolan och skolan?</h3><p>Många förskolor och skolor har en regel: delas inbjudningarna ut i gruppen, så ska alla i gruppen få en. Det är för att inget barn ska se de andra få ett kuvert och själv bli utan. Fråga läraren vad som gäller hos er innan du bestämmer dig.</p>
+<h3>Fördelar med att bjuda hela klassen</h3><ul><li>Ingen blir utanför, och du slipper välja.</li><li>Barnen lär känna varandra bättre, vilket märks i klassen efteråt.</li><li>Det blir enkelt att dela ut inbjudningarna i skolan.</li></ul>
+<h3>Nackdelar</h3><ul><li>20–25 barn kräver en lokal, fler vuxna och mer mat.</li><li>Det kan bli för mycket för ett barn som är blygt eller lätt blir trött.</li><li>Kostnaden per barn gör det dyrt.</li></ul>
+<h3>Fyra rättvisa sätt att bjuda färre</h3>
+<h3>1. Bjud en tydlig grupp</h3><p>Bjud alla i samma lilla grupp på förskolan, eller alla som barnet har i sin basgrupp. När urvalet följer en grupp som redan finns blir det lättare att förklara.</p>
+<h3>2. Åldern plus en</h3><p>Barnet bjuder lika många som det fyller, plus ett. Regeln gör urvalet begripligt både för barnet och för andra föräldrar. Läs mer i guiden om <a href="/kalasbloggen/hur-manga-barn-bjuda-kalas">hur många barn man ska bjuda</a>.</p>
+<h3>3. Skicka inbjudan hem</h3><p>Vill du bjuda några få, skicka inbjudan via sms eller e-post till föräldrarna i stället för att dela ut den i skolan. Be barnet att inte prata om kalaset i klassen.</p>
+<h3>4. Två mindre kalas</h3><p>Ett litet kalas hemma med de närmaste vännerna och ett enkelt fika för klassen i skolan, om läraren tillåter det. Då får alla vara med på något sätt.</p>
+<h3>Undvik att bjuda alla utom en</h3><p>Att bjuda hela klassen utom ett eller två barn är det som gör mest ont. Bjud hellre en mindre och tydligare grupp.</p>
+<h3>Tre tips om du bjuder hela klassen</h3><ul><li>Hyr en lokal eller ha kalaset utomhus när vädret tillåter.</li><li>Be två–tre föräldrar stanna och hjälpa till.</li><li>Välj lekar som fungerar för många, som stafetter och skattjakt i lag. Läs våra <a href="/kalasbloggen/lekar-inomhus-barnkalas">inomhuslekar</a> för fler idéer.</li></ul>
+<p>Oavsett hur många du bjuder skriver du ut inbjudan och diplomen från våra <a href="/kalas">kalaspaket</a> i så många exemplar du behöver. Se till exempel paketen för <a href="/kalas/7-8-aringar">7–8-åringar</a>, där klasskalas är vanligast.</p>`,
+    category: 'Tips',
+    date: '2 januari 2027',
+    imageUrl: '/wf/images/covers/discokalaset-for-7-8-aringar.jpg',
+  },
+  {
     slug: 'hur-manga-barn-bjuda-kalas',
     title: 'Hur många barn ska man bjuda på kalaset?',
     summary: 'Tumregler för hur många gäster som passar barnets ålder, hemmets storlek och antalet vuxna, och hur du räknar med att några inte kommer.',
